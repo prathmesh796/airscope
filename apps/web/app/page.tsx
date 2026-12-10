@@ -341,7 +341,7 @@ export default function Home() {
           <section className="page-intro">
             <div>
               <div className="eyebrow"><span className="live-dot" /> AIR QUALITY INTELLIGENCE</div>
-              <h1>Good morning, Aria <span className="wave">✳</span></h1>
+              <h1>Good morning <span className="wave">✳</span></h1>
               <p>Here&apos;s your air quality briefing for today.</p>
             </div>
             <div className="intro-meta">
