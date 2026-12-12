@@ -1,0 +1,36 @@
+model,horizon,n_test_rows,rmse,mae,severe_rmse,cpcb_macro_f1,train_sec
+Baseline: Persistence (t0),t+1h,3772005,19.26,7.37,112.38,0.7577,0.0
+Baseline: Diurnal (t-24h),t+1h,3766158,37.94,17.61,206.62,0.4969,0.0
+Baseline: Climatology (21-23),t+1h,3607256,41.93,24.47,232.64,0.3663,0.0
+Baseline: Persistence (t0),t+3h,3769958,31.39,14.1,171.59,0.5748,0.0
+Baseline: Diurnal (t-24h),t+3h,3765093,41.16,19.86,217.78,0.4494,0.0
+Baseline: Climatology (21-23),t+3h,3606436,43.66,25.64,239.21,0.3449,0.0
+Baseline: Persistence (t0),t+6h,3767419,39.81,19.03,208.36,0.4662,0.0
+Baseline: Diurnal (t-24h),t+6h,3763568,45.39,22.55,235.52,0.3996,0.0
+Baseline: Climatology (21-23),t+6h,3605214,46.21,27.22,251.03,0.3189,0.0
+Baseline: Persistence (t0),t+12h,3763163,43.79,21.16,229.25,0.4178,0.0
+Baseline: Diurnal (t-24h),t+12h,3760552,46.93,23.37,245.67,0.3787,0.0
+Baseline: Climatology (21-23),t+12h,3602774,46.23,27.08,254.49,0.3136,0.0
+Baseline: Persistence (t0),t+24h,3756368,37.15,16.98,204.6,0.5118,0.0
+Baseline: Diurnal (t-24h),t+24h,3754728,41.04,19.68,217.74,0.4551,0.0
+Baseline: Climatology (21-23),t+24h,3597697,41.7,24.27,232.93,0.3686,0.0
+Baseline: Persistence (t0),next24h_mean,3666922,29.94,14.64,140.86,0.5347,0.0
+Baseline: Diurnal (t-24h),next24h_mean,3663224,36.22,18.34,154.84,0.4552,0.0
+Baseline: Climatology (21-23),next24h_mean,3508513,36.42,22.83,162.98,0.3698,0.0
+LightGBM (GPU),t+1h,3772890,16.71,6.19,124.88,0.7929,3576.3
+LightGBM (GPU),t+3h,3772040,24.46,10.47,177.42,0.6478,587.6
+LightGBM (GPU),t+6h,3770773,28.2,12.77,201.63,0.5702,469.4
+LightGBM (GPU),t+12h,3768243,30.1,14.02,212.11,0.5318,265.7
+LightGBM (GPU),t+24h,3762986,31.2,15.01,217.55,0.5039,188.9
+LightGBM (GPU),next24h_mean,3669980,17.33,9.07,108.07,0.6515,167.7
+XGBoost (Multi-Output GPU),t+1h,3772890,17.47,6.39,132.79,0.7867,170.4
+XGBoost (Multi-Output GPU),t+3h,3772040,24.85,10.64,181.1,0.643,170.4
+XGBoost (Multi-Output GPU),t+6h,3770773,28.2,12.83,201.67,0.57,170.4
+XGBoost (Multi-Output GPU),t+12h,3768243,30.02,14.06,211.93,0.5332,170.4
+XGBoost (Multi-Output GPU),t+24h,3762986,31.17,15.12,216.66,0.5057,170.4
+CatBoost (Multi-GPU T4x2),t+1h,3772890,16.79,6.24,125.2,0.7912,941.0
+Ensemble (LGBM+CB+XGB),t+1h,3772890,16.71,6.16,125.31,0.7943,0.0
+CatBoost (Multi-GPU T4x2),t+6h,3770773,28.05,12.74,199.95,0.5725,972.9
+Ensemble (LGBM+CB+XGB),t+6h,3770773,27.97,12.62,200.69,0.5749,0.0
+CatBoost (Multi-GPU T4x2),t+24h,3762986,31.48,15.33,217.28,0.502,144.9
+Ensemble (LGBM+CB+XGB),t+24h,3762986,31.03,14.93,216.88,0.5061,0.0

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 type City = {
   name: string;
@@ -147,17 +148,6 @@ function Icon({
   return <svg {...common}>{paths[name] ?? paths.grid}</svg>;
 }
 
-function AirscopeMark() {
-  return (
-    <span className="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 32 32" fill="none">
-        <path d="M25.5 5.5C16 5.3 8 8 7.2 16c-.5 5.1 3.5 8.5 8.2 7.7 8-1.3 10.2-9.2 10.1-18.2Z" fill="currentColor" />
-        <path d="M6 26c3.4-6.1 8.5-10.2 15.5-14" stroke="#183b32" strokeWidth="1.8" strokeLinecap="round" />
-      </svg>
-    </span>
-  );
-}
-
 function AqiRing({ value }: { value: number }) {
   const circumference = 2 * Math.PI * 54;
   const progress = Math.min(value / 300, 1);
@@ -263,7 +253,6 @@ function PollutantBar({
 export default function Home() {
   const [selectedCity, setSelectedCity] = useState(cities[0]);
   const [timeRange, setTimeRange] = useState<"24h" | "7d">("24h");
-  const [activeNav, setActiveNav] = useState("Overview");
   const [updated, setUpdated] = useState("2 min ago");
   const [cityMenuOpen, setCityMenuOpen] = useState(false);
   const forecastValues = (timeRange === "24h" ? hourlyValues : weeklyValues)
@@ -272,72 +261,7 @@ export default function Home() {
   const pollutantStatus = (percent: number) => percent > 70 ? "High" : percent > 40 ? "Moderate" : "Low";
 
   return (
-    <div className="app-shell">
-      <aside className="sidebar">
-        <a className="brand" href="#" aria-label="Airscope home">
-          <AirscopeMark />
-          <span>airscope<span className="brand-period">.</span></span>
-        </a>
-
-        <div className="workspace-label">WORKSPACE</div>
-        <nav className="side-nav" aria-label="Main navigation">
-          {[
-            ["Overview", "grid"],
-            ["Air quality map", "map"],
-            ["Forecasts", "chart"],
-            ["Analytics", "layers"],
-          ].map(([label, icon]) => (
-            <button
-              className={`nav-item ${activeNav === label ? "active" : ""}`}
-              key={label}
-              onClick={() => setActiveNav(label)}
-              type="button"
-            >
-              <Icon name={icon} size={17} />
-              <span>{label}</span>
-              {label === "Forecasts" && <span className="nav-new">NEW</span>}
-            </button>
-          ))}
-        </nav>
-
-        <div className="sidebar-bottom">
-          <div className="sidebar-tip">
-            <span className="tip-icon"><Icon name="sun" size={17} /></span>
-            <p>Small steps,<br /><strong>cleaner air.</strong></p>
-            <span className="tip-decoration">✳</span>
-          </div>
-          <button
-            className={`nav-item settings-link ${activeNav === "Settings" ? "active" : ""}`}
-            onClick={() => setActiveNav("Settings")}
-            type="button"
-          >
-            <Icon name="settings" size={17} /><span>Settings</span>
-          </button>
-          <div className="profile">
-            <div className="avatar">AS</div>
-            <div className="profile-copy"><strong>Aria Sharma</strong><span>Free plan</span></div>
-            <button className="icon-button profile-menu" type="button" aria-label="Profile options"><Icon name="down" size={15} /></button>
-          </div>
-        </div>
-      </aside>
-
-      <main className="main-content">
-        <header className="topbar">
-          <div className="breadcrumb"><span>Workspace</span><Icon name="chevron" size={14} /><strong>{activeNav}</strong></div>
-          <div className="topbar-actions">
-            <label className="search-box">
-              <Icon name="search" size={17} />
-              <input aria-label="Search locations" placeholder="Search anything..." />
-              <kbd>⌘ K</kbd>
-            </label>
-            <button className="icon-button notification-button" type="button" aria-label="Notifications">
-              <Icon name="bell" size={18} /><span className="notification-dot" />
-            </button>
-            <div className="top-avatar">AS</div>
-          </div>
-        </header>
-
-        <div className="dashboard">
+    <div className="dashboard">
           <section className="page-intro">
             <div>
               <div className="eyebrow"><span className="live-dot" /> AIR QUALITY INTELLIGENCE</div>
@@ -423,7 +347,7 @@ export default function Home() {
               <ForecastChart values={forecastValues} labels={forecastLabels} />
               <div className="forecast-footer">
                 <span><span className="forecast-dot" /> Peak expected at <strong>4:00 PM</strong></span>
-                <button type="button" onClick={() => setActiveNav("Forecasts")}>View full forecast <Icon name="chevron" size={14} /></button>
+                <Link className="forecast-link" href="/forecasts">View full forecast <Icon name="chevron" size={14} /></Link>
               </div>
             </article>
           </section>
@@ -463,7 +387,7 @@ export default function Home() {
                 <PollutantBar label="NO₂" value={selectedCity.no2.toFixed(1)} unit="µg/m³" percent={Math.min(selectedCity.no2 / 80 * 100, 100)} color="#7ab5ab" status={pollutantStatus(selectedCity.no2 / 80 * 100)} />
                 <PollutantBar label="CO" value={selectedCity.co.toFixed(1)} unit="mg/m³" percent={Math.min(selectedCity.co / 10 * 100, 100)} color="#8796c9" status={pollutantStatus(selectedCity.co / 10 * 100)} />
               </div>
-              <button className="text-link" type="button" onClick={() => setActiveNav("Analytics")}>Explore pollutant analytics <Icon name="chevron" size={14} /></button>
+              <Link className="text-link" href="/analytics">Explore pollutant analytics <Icon name="chevron" size={14} /></Link>
             </article>
 
             <article className="panel outlook-panel">
@@ -499,7 +423,7 @@ export default function Home() {
                   </button>
                 ))}
               </div>
-              <button className="text-link" type="button" onClick={() => setActiveNav("Air quality map")}>Open air quality map <Icon name="chevron" size={14} /></button>
+              <Link className="text-link" href="/map">Open air quality map <Icon name="chevron" size={14} /></Link>
             </article>
           </section>
 
@@ -507,8 +431,6 @@ export default function Home() {
             <span>Airscope <span className="footer-dot">·</span> Understand your air, make healthier choices.</span>
             <span>Demo dashboard · AQI values are illustrative and not for health decisions.</span>
           </footer>
-        </div>
-      </main>
     </div>
   );
 }
