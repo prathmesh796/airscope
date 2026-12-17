@@ -1,0 +1,110 @@
+{
+  "t+1h": {
+    "phi_lgb": 1.02949,
+    "use_smear_lgb": true,
+    "phi_cb": 1.03041,
+    "phi_xgb": 1.02931,
+    "weights_lgb_cb_xgb": [
+      0.5705,
+      0.4295,
+      0.0
+    ],
+    "tuned_cpcb_bp": [
+      30.75,
+      60.0,
+      90.0,
+      123.0,
+      250.0
+    ]
+  },
+  "t+3h": {
+    "phi_lgb": 1.06669,
+    "use_smear_lgb": true,
+    "phi_cb": 1.0,
+    "phi_xgb": 1.06195,
+    "weights_lgb_cb_xgb": [
+      0.55,
+      0.0,
+      0.45
+    ],
+    "tuned_cpcb_bp": [
+      31.5,
+      61.5,
+      92.25,
+      126.0,
+      243.75
+    ]
+  },
+  "t+6h": {
+    "phi_lgb": 1.09042,
+    "use_smear_lgb": true,
+    "phi_cb": 1.09174,
+    "phi_xgb": 1.07992,
+    "weights_lgb_cb_xgb": [
+      0.3105,
+      0.2868,
+      0.4027
+    ],
+    "tuned_cpcb_bp": [
+      31.5,
+      61.5,
+      90.0,
+      123.0,
+      237.5
+    ]
+  },
+  "t+12h": {
+    "phi_lgb": 1.10323,
+    "use_smear_lgb": true,
+    "phi_cb": 1.0,
+    "phi_xgb": 1.09011,
+    "weights_lgb_cb_xgb": [
+      0.55,
+      0.0,
+      0.45
+    ],
+    "tuned_cpcb_bp": [
+      32.25,
+      61.5,
+      90.0,
+      123.0,
+      237.5
+    ]
+  },
+  "t+24h": {
+    "phi_lgb": 1.10885,
+    "use_smear_lgb": true,
+    "phi_cb": 1.11599,
+    "phi_xgb": 1.0907,
+    "weights_lgb_cb_xgb": [
+      0.5117,
+      0.0385,
+      0.4498
+    ],
+    "tuned_cpcb_bp": [
+      32.25,
+      60.0,
+      87.75,
+      123.0,
+      237.5
+    ]
+  },
+  "next24h_mean": {
+    "phi_lgb": 1.02986,
+    "use_smear_lgb": true,
+    "phi_cb": 1.0,
+    "phi_xgb": 1.0,
+    "weights_lgb_cb_xgb": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "tuned_cpcb_bp": [
+      30.75,
+      60.0,
+      87.75,
+      120.0,
+      237.5
+    ]
+  }
+}

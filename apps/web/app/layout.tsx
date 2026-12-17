@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Airscope | Air quality intelligence",
   description:
-    "Explore current air quality, pollutant levels, and illustrative AQI forecasts with Airscope.",
+    "Explore model-backed air quality forecasts and analytics with Airscope.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

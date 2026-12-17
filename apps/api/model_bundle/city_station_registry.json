@@ -1,0 +1,3176 @@
+{
+  "DS1010001": {
+    "city": "DS1010001",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 1,
+    "n_gold_stations": 1,
+    "stations": [
+      {
+        "station_id": "DS1010001",
+        "station_idx": 3,
+        "is_gold_station": 1,
+        "station_clim_pm25": 195.0
+      }
+    ]
+  },
+  "DS1010002": {
+    "city": "DS1010002",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 1,
+    "n_gold_stations": 0,
+    "stations": [
+      {
+        "station_id": "DS1010002",
+        "station_idx": 175,
+        "is_gold_station": 0,
+        "station_clim_pm25": 59.0
+      }
+    ]
+  },
+  "DS1010003": {
+    "city": "DS1010003",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 1,
+    "n_gold_stations": 0,
+    "stations": [
+      {
+        "station_id": "DS1010003",
+        "station_idx": 222,
+        "is_gold_station": 0,
+        "station_clim_pm25": 158.0
+      }
+    ]
+  },
+  "DS1010004": {
+    "city": "DS1010004",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 1,
+    "n_gold_stations": 0,
+    "stations": [
+      {
+        "station_id": "DS1010004",
+        "station_idx": 191,
+        "is_gold_station": 0,
+        "station_clim_pm25": 91.0
+      }
+    ]
+  },
+  "DS1010005": {
+    "city": "DS1010005",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 1,
+    "n_gold_stations": 0,
+    "stations": [
+      {
+        "station_id": "DS1010005",
+        "station_idx": 168,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.0
+      }
+    ]
+  },
+  "site": {
+    "city": "site",
+    "latitude": null,
+    "longitude": null,
+    "n_stations": 515,
+    "n_gold_stations": 162,
+    "stations": [
+      {
+        "station_id": "site_103",
+        "station_idx": 95,
+        "is_gold_station": 1,
+        "station_clim_pm25": 198.12
+      },
+      {
+        "station_id": "site_104",
+        "station_idx": 246,
+        "is_gold_station": 0,
+        "station_clim_pm25": 201.58
+      },
+      {
+        "station_id": "site_105",
+        "station_idx": 51,
+        "is_gold_station": 1,
+        "station_clim_pm25": 206.05
+      },
+      {
+        "station_id": "site_106",
+        "station_idx": 126,
+        "is_gold_station": 1,
+        "station_clim_pm25": 190.93
+      },
+      {
+        "station_id": "site_107",
+        "station_idx": 125,
+        "is_gold_station": 1,
+        "station_clim_pm25": 178.0
+      },
+      {
+        "station_id": "site_108",
+        "station_idx": 83,
+        "is_gold_station": 1,
+        "station_clim_pm25": 143.08
+      },
+      {
+        "station_id": "site_109",
+        "station_idx": 80,
+        "is_gold_station": 1,
+        "station_clim_pm25": 149.01
+      },
+      {
+        "station_id": "site_111",
+        "station_idx": 134,
+        "is_gold_station": 1,
+        "station_clim_pm25": 194.13
+      },
+      {
+        "station_id": "site_113",
+        "station_idx": 60,
+        "is_gold_station": 1,
+        "station_clim_pm25": 209.2
+      },
+      {
+        "station_id": "site_114",
+        "station_idx": 101,
+        "is_gold_station": 1,
+        "station_clim_pm25": 144.17
+      },
+      {
+        "station_id": "site_115",
+        "station_idx": 48,
+        "is_gold_station": 1,
+        "station_clim_pm25": 232.96
+      },
+      {
+        "station_id": "site_117",
+        "station_idx": 93,
+        "is_gold_station": 1,
+        "station_clim_pm25": 221.54
+      },
+      {
+        "station_id": "site_118",
+        "station_idx": 119,
+        "is_gold_station": 1,
+        "station_clim_pm25": 165.33
+      },
+      {
+        "station_id": "site_119",
+        "station_idx": 124,
+        "is_gold_station": 1,
+        "station_clim_pm25": 210.33
+      },
+      {
+        "station_id": "site_122",
+        "station_idx": 100,
+        "is_gold_station": 1,
+        "station_clim_pm25": 210.25
+      },
+      {
+        "station_id": "site_124",
+        "station_idx": 54,
+        "is_gold_station": 1,
+        "station_clim_pm25": 283.5
+      },
+      {
+        "station_id": "site_125",
+        "station_idx": 53,
+        "is_gold_station": 1,
+        "station_clim_pm25": 281.62
+      },
+      {
+        "station_id": "site_134",
+        "station_idx": 154,
+        "is_gold_station": 1,
+        "station_clim_pm25": 96.51
+      },
+      {
+        "station_id": "site_136",
+        "station_idx": 118,
+        "is_gold_station": 1,
+        "station_clim_pm25": 85.85
+      },
+      {
+        "station_id": "site_1390",
+        "station_idx": 27,
+        "is_gold_station": 1,
+        "station_clim_pm25": 55.13
+      },
+      {
+        "station_id": "site_1391",
+        "station_idx": 70,
+        "is_gold_station": 1,
+        "station_clim_pm25": 154.76
+      },
+      {
+        "station_id": "site_1392",
+        "station_idx": 236,
+        "is_gold_station": 0,
+        "station_clim_pm25": 69.57
+      },
+      {
+        "station_id": "site_1393",
+        "station_idx": 37,
+        "is_gold_station": 1,
+        "station_clim_pm25": 79.58
+      },
+      {
+        "station_id": "site_1394",
+        "station_idx": 96,
+        "is_gold_station": 1,
+        "station_clim_pm25": 102.09
+      },
+      {
+        "station_id": "site_1395",
+        "station_idx": 102,
+        "is_gold_station": 1,
+        "station_clim_pm25": 72.1
+      },
+      {
+        "station_id": "site_1396",
+        "station_idx": 25,
+        "is_gold_station": 1,
+        "station_clim_pm25": 86.2
+      },
+      {
+        "station_id": "site_1397",
+        "station_idx": 13,
+        "is_gold_station": 1,
+        "station_clim_pm25": 109.62
+      },
+      {
+        "station_id": "site_1399",
+        "station_idx": 64,
+        "is_gold_station": 1,
+        "station_clim_pm25": 79.25
+      },
+      {
+        "station_id": "site_1400",
+        "station_idx": 209,
+        "is_gold_station": 0,
+        "station_clim_pm25": 75.75
+      },
+      {
+        "station_id": "site_1401",
+        "station_idx": 66,
+        "is_gold_station": 1,
+        "station_clim_pm25": 146.75
+      },
+      {
+        "station_id": "site_1402",
+        "station_idx": 11,
+        "is_gold_station": 1,
+        "station_clim_pm25": 93.75
+      },
+      {
+        "station_id": "site_1403",
+        "station_idx": 110,
+        "is_gold_station": 1,
+        "station_clim_pm25": 53.25
+      },
+      {
+        "station_id": "site_1404",
+        "station_idx": 103,
+        "is_gold_station": 1,
+        "station_clim_pm25": 60.0
+      },
+      {
+        "station_id": "site_1406",
+        "station_idx": 68,
+        "is_gold_station": 1,
+        "station_clim_pm25": 70.38
+      },
+      {
+        "station_id": "site_1408",
+        "station_idx": 194,
+        "is_gold_station": 0,
+        "station_clim_pm25": 92.87
+      },
+      {
+        "station_id": "site_1410",
+        "station_idx": 253,
+        "is_gold_station": 0,
+        "station_clim_pm25": 35.49
+      },
+      {
+        "station_id": "site_1416",
+        "station_idx": 61,
+        "is_gold_station": 1,
+        "station_clim_pm25": 112.08
+      },
+      {
+        "station_id": "site_1418",
+        "station_idx": 79,
+        "is_gold_station": 1,
+        "station_clim_pm25": 89.68
+      },
+      {
+        "station_id": "site_1419",
+        "station_idx": 20,
+        "is_gold_station": 1,
+        "station_clim_pm25": 77.28
+      },
+      {
+        "station_id": "site_1420",
+        "station_idx": 58,
+        "is_gold_station": 1,
+        "station_clim_pm25": 258.25
+      },
+      {
+        "station_id": "site_1421",
+        "station_idx": 8,
+        "is_gold_station": 1,
+        "station_clim_pm25": 224.0
+      },
+      {
+        "station_id": "site_1422",
+        "station_idx": 1,
+        "is_gold_station": 1,
+        "station_clim_pm25": 287.0
+      },
+      {
+        "station_id": "site_1423",
+        "station_idx": 49,
+        "is_gold_station": 1,
+        "station_clim_pm25": 293.0
+      },
+      {
+        "station_id": "site_1424",
+        "station_idx": 39,
+        "is_gold_station": 1,
+        "station_clim_pm25": 261.62
+      },
+      {
+        "station_id": "site_1425",
+        "station_idx": 23,
+        "is_gold_station": 1,
+        "station_clim_pm25": 224.75
+      },
+      {
+        "station_id": "site_1426",
+        "station_idx": 7,
+        "is_gold_station": 1,
+        "station_clim_pm25": 222.5
+      },
+      {
+        "station_id": "site_1427",
+        "station_idx": 77,
+        "is_gold_station": 1,
+        "station_clim_pm25": 152.0
+      },
+      {
+        "station_id": "site_1428",
+        "station_idx": 5,
+        "is_gold_station": 1,
+        "station_clim_pm25": 239.75
+      },
+      {
+        "station_id": "site_1429",
+        "station_idx": 16,
+        "is_gold_station": 1,
+        "station_clim_pm25": 279.75
+      },
+      {
+        "station_id": "site_1430",
+        "station_idx": 2,
+        "is_gold_station": 1,
+        "station_clim_pm25": 291.21
+      },
+      {
+        "station_id": "site_1431",
+        "station_idx": 31,
+        "is_gold_station": 1,
+        "station_clim_pm25": 256.0
+      },
+      {
+        "station_id": "site_1432",
+        "station_idx": 41,
+        "is_gold_station": 1,
+        "station_clim_pm25": 249.12
+      },
+      {
+        "station_id": "site_1433",
+        "station_idx": 87,
+        "is_gold_station": 1,
+        "station_clim_pm25": 22.38
+      },
+      {
+        "station_id": "site_1434",
+        "station_idx": 44,
+        "is_gold_station": 1,
+        "station_clim_pm25": 271.0
+      },
+      {
+        "station_id": "site_1435",
+        "station_idx": 65,
+        "is_gold_station": 1,
+        "station_clim_pm25": 267.25
+      },
+      {
+        "station_id": "site_1437",
+        "station_idx": 0,
+        "is_gold_station": 1,
+        "station_clim_pm25": 75.32
+      },
+      {
+        "station_id": "site_1438",
+        "station_idx": 4,
+        "is_gold_station": 1,
+        "station_clim_pm25": 95.76
+      },
+      {
+        "station_id": "site_144",
+        "station_idx": 45,
+        "is_gold_station": 1,
+        "station_clim_pm25": 185.25
+      },
+      {
+        "station_id": "site_1447",
+        "station_idx": 302,
+        "is_gold_station": 0,
+        "station_clim_pm25": 45.49
+      },
+      {
+        "station_id": "site_1450",
+        "station_idx": 19,
+        "is_gold_station": 1,
+        "station_clim_pm25": 79.88
+      },
+      {
+        "station_id": "site_146",
+        "station_idx": 242,
+        "is_gold_station": 0,
+        "station_clim_pm25": 141.78
+      },
+      {
+        "station_id": "site_147",
+        "station_idx": 189,
+        "is_gold_station": 0,
+        "station_clim_pm25": 119.47
+      },
+      {
+        "station_id": "site_153",
+        "station_idx": 133,
+        "is_gold_station": 1,
+        "station_clim_pm25": 135.25
+      },
+      {
+        "station_id": "site_1538",
+        "station_idx": 248,
+        "is_gold_station": 0,
+        "station_clim_pm25": 101.67
+      },
+      {
+        "station_id": "site_1541",
+        "station_idx": 115,
+        "is_gold_station": 1,
+        "station_clim_pm25": 194.0
+      },
+      {
+        "station_id": "site_1542",
+        "station_idx": 14,
+        "is_gold_station": 1,
+        "station_clim_pm25": 136.5
+      },
+      {
+        "station_id": "site_1549",
+        "station_idx": 127,
+        "is_gold_station": 1,
+        "station_clim_pm25": 65.76
+      },
+      {
+        "station_id": "site_1550",
+        "station_idx": 117,
+        "is_gold_station": 1,
+        "station_clim_pm25": 165.75
+      },
+      {
+        "station_id": "site_1553",
+        "station_idx": 131,
+        "is_gold_station": 1,
+        "station_clim_pm25": 52.0
+      },
+      {
+        "station_id": "site_1554",
+        "station_idx": 136,
+        "is_gold_station": 1,
+        "station_clim_pm25": 35.75
+      },
+      {
+        "station_id": "site_1555",
+        "station_idx": 46,
+        "is_gold_station": 1,
+        "station_clim_pm25": 30.75
+      },
+      {
+        "station_id": "site_1556",
+        "station_idx": 122,
+        "is_gold_station": 1,
+        "station_clim_pm25": 49.0
+      },
+      {
+        "station_id": "site_1557",
+        "station_idx": 167,
+        "is_gold_station": 0,
+        "station_clim_pm25": 44.38
+      },
+      {
+        "station_id": "site_1558",
+        "station_idx": 135,
+        "is_gold_station": 1,
+        "station_clim_pm25": 40.75
+      },
+      {
+        "station_id": "site_1560",
+        "station_idx": 15,
+        "is_gold_station": 1,
+        "station_clim_pm25": 241.5
+      },
+      {
+        "station_id": "site_1561",
+        "station_idx": 26,
+        "is_gold_station": 1,
+        "station_clim_pm25": 300.0
+      },
+      {
+        "station_id": "site_1562",
+        "station_idx": 18,
+        "is_gold_station": 1,
+        "station_clim_pm25": 188.0
+      },
+      {
+        "station_id": "site_1563",
+        "station_idx": 38,
+        "is_gold_station": 1,
+        "station_clim_pm25": 200.5
+      },
+      {
+        "station_id": "site_157",
+        "station_idx": 152,
+        "is_gold_station": 1,
+        "station_clim_pm25": 197.5
+      },
+      {
+        "station_id": "site_158",
+        "station_idx": 92,
+        "is_gold_station": 1,
+        "station_clim_pm25": 146.5
+      },
+      {
+        "station_id": "site_159",
+        "station_idx": 169,
+        "is_gold_station": 0,
+        "station_clim_pm25": 196.75
+      },
+      {
+        "station_id": "site_161",
+        "station_idx": 200,
+        "is_gold_station": 0,
+        "station_clim_pm25": 79.64
+      },
+      {
+        "station_id": "site_162",
+        "station_idx": 132,
+        "is_gold_station": 1,
+        "station_clim_pm25": 27.01
+      },
+      {
+        "station_id": "site_163",
+        "station_idx": 202,
+        "is_gold_station": 0,
+        "station_clim_pm25": 35.69
+      },
+      {
+        "station_id": "site_199",
+        "station_idx": 137,
+        "is_gold_station": 1,
+        "station_clim_pm25": 76.38
+      },
+      {
+        "station_id": "site_251",
+        "station_idx": 82,
+        "is_gold_station": 1,
+        "station_clim_pm25": 78.0
+      },
+      {
+        "station_id": "site_252",
+        "station_idx": 150,
+        "is_gold_station": 1,
+        "station_clim_pm25": 42.38
+      },
+      {
+        "station_id": "site_253",
+        "station_idx": 9,
+        "is_gold_station": 1,
+        "station_clim_pm25": 107.71
+      },
+      {
+        "station_id": "site_255",
+        "station_idx": 113,
+        "is_gold_station": 1,
+        "station_clim_pm25": 110.51
+      },
+      {
+        "station_id": "site_256",
+        "station_idx": 55,
+        "is_gold_station": 1,
+        "station_clim_pm25": 86.18
+      },
+      {
+        "station_id": "site_258",
+        "station_idx": 237,
+        "is_gold_station": 0,
+        "station_clim_pm25": 57.0
+      },
+      {
+        "station_id": "site_260",
+        "station_idx": 71,
+        "is_gold_station": 1,
+        "station_clim_pm25": 74.0
+      },
+      {
+        "station_id": "site_262",
+        "station_idx": 128,
+        "is_gold_station": 1,
+        "station_clim_pm25": 56.0
+      },
+      {
+        "station_id": "site_263",
+        "station_idx": 312,
+        "is_gold_station": 0,
+        "station_clim_pm25": 217.0
+      },
+      {
+        "station_id": "site_271",
+        "station_idx": 105,
+        "is_gold_station": 1,
+        "station_clim_pm25": 68.75
+      },
+      {
+        "station_id": "site_272",
+        "station_idx": 29,
+        "is_gold_station": 1,
+        "station_clim_pm25": 108.73
+      },
+      {
+        "station_id": "site_273",
+        "station_idx": 17,
+        "is_gold_station": 1,
+        "station_clim_pm25": 60.67
+      },
+      {
+        "station_id": "site_274",
+        "station_idx": 72,
+        "is_gold_station": 1,
+        "station_clim_pm25": 234.49
+      },
+      {
+        "station_id": "site_275",
+        "station_idx": 240,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.5
+      },
+      {
+        "station_id": "site_276",
+        "station_idx": 35,
+        "is_gold_station": 1,
+        "station_clim_pm25": 113.0
+      },
+      {
+        "station_id": "site_277",
+        "station_idx": 56,
+        "is_gold_station": 1,
+        "station_clim_pm25": 153.1
+      },
+      {
+        "station_id": "site_288",
+        "station_idx": 97,
+        "is_gold_station": 1,
+        "station_clim_pm25": 26.59
+      },
+      {
+        "station_id": "site_292",
+        "station_idx": 334,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.86
+      },
+      {
+        "station_id": "site_293",
+        "station_idx": 173,
+        "is_gold_station": 0,
+        "station_clim_pm25": 38.89
+      },
+      {
+        "station_id": "site_294",
+        "station_idx": 28,
+        "is_gold_station": 1,
+        "station_clim_pm25": 92.88
+      },
+      {
+        "station_id": "site_295",
+        "station_idx": 306,
+        "is_gold_station": 0,
+        "station_clim_pm25": 97.37
+      },
+      {
+        "station_id": "site_296",
+        "station_idx": 81,
+        "is_gold_station": 1,
+        "station_clim_pm25": 141.4
+      },
+      {
+        "station_id": "site_297",
+        "station_idx": 50,
+        "is_gold_station": 1,
+        "station_clim_pm25": 155.65
+      },
+      {
+        "station_id": "site_298",
+        "station_idx": 148,
+        "is_gold_station": 1,
+        "station_clim_pm25": 77.88
+      },
+      {
+        "station_id": "site_299",
+        "station_idx": 163,
+        "is_gold_station": 0,
+        "station_clim_pm25": 84.54
+      },
+      {
+        "station_id": "site_300",
+        "station_idx": 89,
+        "is_gold_station": 1,
+        "station_clim_pm25": 69.1
+      },
+      {
+        "station_id": "site_301",
+        "station_idx": 108,
+        "is_gold_station": 1,
+        "station_clim_pm25": 277.62
+      },
+      {
+        "station_id": "site_302",
+        "station_idx": 238,
+        "is_gold_station": 0,
+        "station_clim_pm25": 35.78
+      },
+      {
+        "station_id": "site_303",
+        "station_idx": 107,
+        "is_gold_station": 1,
+        "station_clim_pm25": 100.44
+      },
+      {
+        "station_id": "site_304",
+        "station_idx": 109,
+        "is_gold_station": 1,
+        "station_clim_pm25": 70.18
+      },
+      {
+        "station_id": "site_305",
+        "station_idx": 516,
+        "is_gold_station": 0,
+        "station_clim_pm25": 52.7
+      },
+      {
+        "station_id": "site_306",
+        "station_idx": 176,
+        "is_gold_station": 0,
+        "station_clim_pm25": 31.89
+      },
+      {
+        "station_id": "site_307",
+        "station_idx": 84,
+        "is_gold_station": 1,
+        "station_clim_pm25": 93.25
+      },
+      {
+        "station_id": "site_308",
+        "station_idx": 90,
+        "is_gold_station": 1,
+        "station_clim_pm25": 63.76
+      },
+      {
+        "station_id": "site_309",
+        "station_idx": 36,
+        "is_gold_station": 1,
+        "station_clim_pm25": 145.95
+      },
+      {
+        "station_id": "site_5023",
+        "station_idx": 76,
+        "is_gold_station": 1,
+        "station_clim_pm25": 121.0
+      },
+      {
+        "station_id": "site_5024",
+        "station_idx": 32,
+        "is_gold_station": 1,
+        "station_clim_pm25": 247.75
+      },
+      {
+        "station_id": "site_5025",
+        "station_idx": 228,
+        "is_gold_station": 0,
+        "station_clim_pm25": 142.48
+      },
+      {
+        "station_id": "site_5039",
+        "station_idx": 227,
+        "is_gold_station": 0,
+        "station_clim_pm25": 154.53
+      },
+      {
+        "station_id": "site_5040",
+        "station_idx": 215,
+        "is_gold_station": 0,
+        "station_clim_pm25": 35.16
+      },
+      {
+        "station_id": "site_5041",
+        "station_idx": 281,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.16
+      },
+      {
+        "station_id": "site_5042",
+        "station_idx": 111,
+        "is_gold_station": 1,
+        "station_clim_pm25": 55.22
+      },
+      {
+        "station_id": "site_5043",
+        "station_idx": 206,
+        "is_gold_station": 0,
+        "station_clim_pm25": 103.43
+      },
+      {
+        "station_id": "site_5044",
+        "station_idx": 275,
+        "is_gold_station": 0,
+        "station_clim_pm25": 126.32
+      },
+      {
+        "station_id": "site_5045",
+        "station_idx": 210,
+        "is_gold_station": 0,
+        "station_clim_pm25": 120.73
+      },
+      {
+        "station_id": "site_5046",
+        "station_idx": 249,
+        "is_gold_station": 0,
+        "station_clim_pm25": 101.45
+      },
+      {
+        "station_id": "site_5047",
+        "station_idx": 223,
+        "is_gold_station": 0,
+        "station_clim_pm25": 109.35
+      },
+      {
+        "station_id": "site_5048",
+        "station_idx": 264,
+        "is_gold_station": 0,
+        "station_clim_pm25": 73.33
+      },
+      {
+        "station_id": "site_5049",
+        "station_idx": 198,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.27
+      },
+      {
+        "station_id": "site_5050",
+        "station_idx": 221,
+        "is_gold_station": 0,
+        "station_clim_pm25": 22.43
+      },
+      {
+        "station_id": "site_5051",
+        "station_idx": 208,
+        "is_gold_station": 0,
+        "station_clim_pm25": 85.77
+      },
+      {
+        "station_id": "site_5052",
+        "station_idx": 217,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.2
+      },
+      {
+        "station_id": "site_5053",
+        "station_idx": 233,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.65
+      },
+      {
+        "station_id": "site_5054",
+        "station_idx": 256,
+        "is_gold_station": 0,
+        "station_clim_pm25": 88.85
+      },
+      {
+        "station_id": "site_5055",
+        "station_idx": 219,
+        "is_gold_station": 0,
+        "station_clim_pm25": 33.03
+      },
+      {
+        "station_id": "site_5056",
+        "station_idx": 218,
+        "is_gold_station": 0,
+        "station_clim_pm25": 120.33
+      },
+      {
+        "station_id": "site_5057",
+        "station_idx": 259,
+        "is_gold_station": 0,
+        "station_clim_pm25": 117.2
+      },
+      {
+        "station_id": "site_5060",
+        "station_idx": 207,
+        "is_gold_station": 0,
+        "station_clim_pm25": 157.59
+      },
+      {
+        "station_id": "site_5065",
+        "station_idx": 129,
+        "is_gold_station": 1,
+        "station_clim_pm25": 95.25
+      },
+      {
+        "station_id": "site_5066",
+        "station_idx": 75,
+        "is_gold_station": 1,
+        "station_clim_pm25": 46.14
+      },
+      {
+        "station_id": "site_5067",
+        "station_idx": 91,
+        "is_gold_station": 1,
+        "station_clim_pm25": 69.84
+      },
+      {
+        "station_id": "site_5068",
+        "station_idx": 288,
+        "is_gold_station": 0,
+        "station_clim_pm25": 27.69
+      },
+      {
+        "station_id": "site_5071",
+        "station_idx": 193,
+        "is_gold_station": 0,
+        "station_clim_pm25": 116.0
+      },
+      {
+        "station_id": "site_5072",
+        "station_idx": 220,
+        "is_gold_station": 0,
+        "station_clim_pm25": 92.23
+      },
+      {
+        "station_id": "site_5073",
+        "station_idx": 140,
+        "is_gold_station": 1,
+        "station_clim_pm25": 150.03
+      },
+      {
+        "station_id": "site_5081",
+        "station_idx": 21,
+        "is_gold_station": 1,
+        "station_clim_pm25": 167.0
+      },
+      {
+        "station_id": "site_5082",
+        "station_idx": 24,
+        "is_gold_station": 1,
+        "station_clim_pm25": 156.12
+      },
+      {
+        "station_id": "site_5083",
+        "station_idx": 116,
+        "is_gold_station": 1,
+        "station_clim_pm25": 193.75
+      },
+      {
+        "station_id": "site_5092",
+        "station_idx": 388,
+        "is_gold_station": 0,
+        "station_clim_pm25": 36.32
+      },
+      {
+        "station_id": "site_5094",
+        "station_idx": 390,
+        "is_gold_station": 0,
+        "station_clim_pm25": 64.79
+      },
+      {
+        "station_id": "site_5101",
+        "station_idx": 57,
+        "is_gold_station": 1,
+        "station_clim_pm25": 126.22
+      },
+      {
+        "station_id": "site_5102",
+        "station_idx": 272,
+        "is_gold_station": 0,
+        "station_clim_pm25": 69.26
+      },
+      {
+        "station_id": "site_5103",
+        "station_idx": 188,
+        "is_gold_station": 0,
+        "station_clim_pm25": 99.94
+      },
+      {
+        "station_id": "site_5104",
+        "station_idx": 139,
+        "is_gold_station": 1,
+        "station_clim_pm25": 78.92
+      },
+      {
+        "station_id": "site_5105",
+        "station_idx": 213,
+        "is_gold_station": 0,
+        "station_clim_pm25": 31.6
+      },
+      {
+        "station_id": "site_5106",
+        "station_idx": 257,
+        "is_gold_station": 0,
+        "station_clim_pm25": 85.72
+      },
+      {
+        "station_id": "site_5107",
+        "station_idx": 181,
+        "is_gold_station": 0,
+        "station_clim_pm25": 61.33
+      },
+      {
+        "station_id": "site_5109",
+        "station_idx": 138,
+        "is_gold_station": 1,
+        "station_clim_pm25": 135.5
+      },
+      {
+        "station_id": "site_5110",
+        "station_idx": 174,
+        "is_gold_station": 0,
+        "station_clim_pm25": 110.44
+      },
+      {
+        "station_id": "site_5111",
+        "station_idx": 6,
+        "is_gold_station": 1,
+        "station_clim_pm25": 125.01
+      },
+      {
+        "station_id": "site_5112",
+        "station_idx": 166,
+        "is_gold_station": 0,
+        "station_clim_pm25": 67.69
+      },
+      {
+        "station_id": "site_5113",
+        "station_idx": 170,
+        "is_gold_station": 0,
+        "station_clim_pm25": 58.04
+      },
+      {
+        "station_id": "site_5114",
+        "station_idx": 159,
+        "is_gold_station": 1,
+        "station_clim_pm25": 63.95
+      },
+      {
+        "station_id": "site_5115",
+        "station_idx": 180,
+        "is_gold_station": 0,
+        "station_clim_pm25": 62.98
+      },
+      {
+        "station_id": "site_5118",
+        "station_idx": 187,
+        "is_gold_station": 0,
+        "station_clim_pm25": 86.35
+      },
+      {
+        "station_id": "site_5119",
+        "station_idx": 164,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.07
+      },
+      {
+        "station_id": "site_5120",
+        "station_idx": 205,
+        "is_gold_station": 0,
+        "station_clim_pm25": 56.86
+      },
+      {
+        "station_id": "site_5121",
+        "station_idx": 63,
+        "is_gold_station": 1,
+        "station_clim_pm25": 182.25
+      },
+      {
+        "station_id": "site_5122",
+        "station_idx": 69,
+        "is_gold_station": 1,
+        "station_clim_pm25": 195.0
+      },
+      {
+        "station_id": "site_5123",
+        "station_idx": 33,
+        "is_gold_station": 1,
+        "station_clim_pm25": 171.75
+      },
+      {
+        "station_id": "site_5124",
+        "station_idx": 104,
+        "is_gold_station": 1,
+        "station_clim_pm25": 13.26
+      },
+      {
+        "station_id": "site_5125",
+        "station_idx": 74,
+        "is_gold_station": 1,
+        "station_clim_pm25": 24.49
+      },
+      {
+        "station_id": "site_5126",
+        "station_idx": 30,
+        "is_gold_station": 1,
+        "station_clim_pm25": 103.1
+      },
+      {
+        "station_id": "site_5127",
+        "station_idx": 43,
+        "is_gold_station": 1,
+        "station_clim_pm25": 82.83
+      },
+      {
+        "station_id": "site_5128",
+        "station_idx": 59,
+        "is_gold_station": 1,
+        "station_clim_pm25": 88.0
+      },
+      {
+        "station_id": "site_5129",
+        "station_idx": 52,
+        "is_gold_station": 1,
+        "station_clim_pm25": 118.32
+      },
+      {
+        "station_id": "site_5131",
+        "station_idx": 289,
+        "is_gold_station": 0,
+        "station_clim_pm25": 17.29
+      },
+      {
+        "station_id": "site_5238",
+        "station_idx": 85,
+        "is_gold_station": 1,
+        "station_clim_pm25": 137.68
+      },
+      {
+        "station_id": "site_5247",
+        "station_idx": 12,
+        "is_gold_station": 1,
+        "station_clim_pm25": 99.0
+      },
+      {
+        "station_id": "site_5248",
+        "station_idx": 22,
+        "is_gold_station": 1,
+        "station_clim_pm25": 68.0
+      },
+      {
+        "station_id": "site_5249",
+        "station_idx": 40,
+        "is_gold_station": 1,
+        "station_clim_pm25": 116.62
+      },
+      {
+        "station_id": "site_5250",
+        "station_idx": 42,
+        "is_gold_station": 1,
+        "station_clim_pm25": 120.25
+      },
+      {
+        "station_id": "site_5254",
+        "station_idx": 114,
+        "is_gold_station": 1,
+        "station_clim_pm25": 49.0
+      },
+      {
+        "station_id": "site_5255",
+        "station_idx": 178,
+        "is_gold_station": 0,
+        "station_clim_pm25": 41.88
+      },
+      {
+        "station_id": "site_5257",
+        "station_idx": 112,
+        "is_gold_station": 1,
+        "station_clim_pm25": 143.5
+      },
+      {
+        "station_id": "site_5258",
+        "station_idx": 120,
+        "is_gold_station": 1,
+        "station_clim_pm25": 141.62
+      },
+      {
+        "station_id": "site_5261",
+        "station_idx": 67,
+        "is_gold_station": 1,
+        "station_clim_pm25": 159.85
+      },
+      {
+        "station_id": "site_5262",
+        "station_idx": 10,
+        "is_gold_station": 1,
+        "station_clim_pm25": 195.0
+      },
+      {
+        "station_id": "site_5263",
+        "station_idx": 165,
+        "is_gold_station": 0,
+        "station_clim_pm25": 247.71
+      },
+      {
+        "station_id": "site_5264",
+        "station_idx": 94,
+        "is_gold_station": 1,
+        "station_clim_pm25": 23.08
+      },
+      {
+        "station_id": "site_5265",
+        "station_idx": 177,
+        "is_gold_station": 0,
+        "station_clim_pm25": 19.06
+      },
+      {
+        "station_id": "site_5266",
+        "station_idx": 88,
+        "is_gold_station": 1,
+        "station_clim_pm25": 20.88
+      },
+      {
+        "station_id": "site_5267",
+        "station_idx": 172,
+        "is_gold_station": 0,
+        "station_clim_pm25": 21.21
+      },
+      {
+        "station_id": "site_5269",
+        "station_idx": 224,
+        "is_gold_station": 0,
+        "station_clim_pm25": 27.33
+      },
+      {
+        "station_id": "site_5270",
+        "station_idx": 365,
+        "is_gold_station": 0,
+        "station_clim_pm25": 68.71
+      },
+      {
+        "station_id": "site_5273",
+        "station_idx": 34,
+        "is_gold_station": 1,
+        "station_clim_pm25": 196.62
+      },
+      {
+        "station_id": "site_5276",
+        "station_idx": 203,
+        "is_gold_station": 0,
+        "station_clim_pm25": 42.96
+      },
+      {
+        "station_id": "site_5331",
+        "station_idx": 130,
+        "is_gold_station": 1,
+        "station_clim_pm25": 38.14
+      },
+      {
+        "station_id": "site_5334",
+        "station_idx": 182,
+        "is_gold_station": 0,
+        "station_clim_pm25": 40.74
+      },
+      {
+        "station_id": "site_5335",
+        "station_idx": 99,
+        "is_gold_station": 1,
+        "station_clim_pm25": 128.5
+      },
+      {
+        "station_id": "site_5336",
+        "station_idx": 78,
+        "is_gold_station": 1,
+        "station_clim_pm25": 223.7
+      },
+      {
+        "station_id": "site_5337",
+        "station_idx": 86,
+        "is_gold_station": 1,
+        "station_clim_pm25": 136.92
+      },
+      {
+        "station_id": "site_5338",
+        "station_idx": 62,
+        "is_gold_station": 1,
+        "station_clim_pm25": 72.12
+      },
+      {
+        "station_id": "site_5339",
+        "station_idx": 183,
+        "is_gold_station": 0,
+        "station_clim_pm25": 124.17
+      },
+      {
+        "station_id": "site_5340",
+        "station_idx": 212,
+        "is_gold_station": 0,
+        "station_clim_pm25": 195.05
+      },
+      {
+        "station_id": "site_5341",
+        "station_idx": 247,
+        "is_gold_station": 0,
+        "station_clim_pm25": 99.53
+      },
+      {
+        "station_id": "site_5342",
+        "station_idx": 230,
+        "is_gold_station": 0,
+        "station_clim_pm25": 201.09
+      },
+      {
+        "station_id": "site_5344",
+        "station_idx": 186,
+        "is_gold_station": 0,
+        "station_clim_pm25": 145.33
+      },
+      {
+        "station_id": "site_5345",
+        "station_idx": 179,
+        "is_gold_station": 0,
+        "station_clim_pm25": 187.7
+      },
+      {
+        "station_id": "site_5346",
+        "station_idx": 291,
+        "is_gold_station": 0,
+        "station_clim_pm25": 8.57
+      },
+      {
+        "station_id": "site_5361",
+        "station_idx": 171,
+        "is_gold_station": 0,
+        "station_clim_pm25": 45.25
+      },
+      {
+        "station_id": "site_5362",
+        "station_idx": 204,
+        "is_gold_station": 0,
+        "station_clim_pm25": 69.33
+      },
+      {
+        "station_id": "site_5363",
+        "station_idx": 98,
+        "is_gold_station": 1,
+        "station_clim_pm25": 43.0
+      },
+      {
+        "station_id": "site_5364",
+        "station_idx": 121,
+        "is_gold_station": 1,
+        "station_clim_pm25": 31.12
+      },
+      {
+        "station_id": "site_5365",
+        "station_idx": 155,
+        "is_gold_station": 1,
+        "station_clim_pm25": 20.25
+      },
+      {
+        "station_id": "site_5370",
+        "station_idx": 47,
+        "is_gold_station": 1,
+        "station_clim_pm25": 212.8
+      },
+      {
+        "station_id": "site_5375",
+        "station_idx": 147,
+        "is_gold_station": 1,
+        "station_clim_pm25": 26.9
+      },
+      {
+        "station_id": "site_5390",
+        "station_idx": 161,
+        "is_gold_station": 1,
+        "station_clim_pm25": 30.3
+      },
+      {
+        "station_id": "site_5391",
+        "station_idx": 73,
+        "is_gold_station": 1,
+        "station_clim_pm25": 20.62
+      },
+      {
+        "station_id": "site_5392",
+        "station_idx": 315,
+        "is_gold_station": 0,
+        "station_clim_pm25": 82.93
+      },
+      {
+        "station_id": "site_5393",
+        "station_idx": 323,
+        "is_gold_station": 0,
+        "station_clim_pm25": 131.45
+      },
+      {
+        "station_id": "site_5394",
+        "station_idx": 195,
+        "is_gold_station": 0,
+        "station_clim_pm25": 94.68
+      },
+      {
+        "station_id": "site_5395",
+        "station_idx": 326,
+        "is_gold_station": 0,
+        "station_clim_pm25": 185.79
+      },
+      {
+        "station_id": "site_5396",
+        "station_idx": 211,
+        "is_gold_station": 0,
+        "station_clim_pm25": 114.49
+      },
+      {
+        "station_id": "site_5397",
+        "station_idx": 239,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.23
+      },
+      {
+        "station_id": "site_5398",
+        "station_idx": 192,
+        "is_gold_station": 0,
+        "station_clim_pm25": 85.04
+      },
+      {
+        "station_id": "site_5399",
+        "station_idx": 255,
+        "is_gold_station": 0,
+        "station_clim_pm25": 83.39
+      },
+      {
+        "station_id": "site_5400",
+        "station_idx": 197,
+        "is_gold_station": 0,
+        "station_clim_pm25": 64.86
+      },
+      {
+        "station_id": "site_5401",
+        "station_idx": 340,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.79
+      },
+      {
+        "station_id": "site_5402",
+        "station_idx": 263,
+        "is_gold_station": 0,
+        "station_clim_pm25": 67.68
+      },
+      {
+        "station_id": "site_5403",
+        "station_idx": 199,
+        "is_gold_station": 0,
+        "station_clim_pm25": 61.56
+      },
+      {
+        "station_id": "site_5404",
+        "station_idx": 235,
+        "is_gold_station": 0,
+        "station_clim_pm25": 83.67
+      },
+      {
+        "station_id": "site_5408",
+        "station_idx": 300,
+        "is_gold_station": 0,
+        "station_clim_pm25": 96.42
+      },
+      {
+        "station_id": "site_5409",
+        "station_idx": 225,
+        "is_gold_station": 0,
+        "station_clim_pm25": 119.77
+      },
+      {
+        "station_id": "site_5412",
+        "station_idx": 229,
+        "is_gold_station": 0,
+        "station_clim_pm25": 80.89
+      },
+      {
+        "station_id": "site_5413",
+        "station_idx": 146,
+        "is_gold_station": 1,
+        "station_clim_pm25": 72.62
+      },
+      {
+        "station_id": "site_5414",
+        "station_idx": 331,
+        "is_gold_station": 0,
+        "station_clim_pm25": 26.0
+      },
+      {
+        "station_id": "site_5415",
+        "station_idx": 258,
+        "is_gold_station": 0,
+        "station_clim_pm25": 26.3
+      },
+      {
+        "station_id": "site_5417",
+        "station_idx": 123,
+        "is_gold_station": 1,
+        "station_clim_pm25": 107.07
+      },
+      {
+        "station_id": "site_5419",
+        "station_idx": 267,
+        "is_gold_station": 0,
+        "station_clim_pm25": 30.85
+      },
+      {
+        "station_id": "site_5421",
+        "station_idx": 144,
+        "is_gold_station": 1,
+        "station_clim_pm25": 43.91
+      },
+      {
+        "station_id": "site_5422",
+        "station_idx": 162,
+        "is_gold_station": 1,
+        "station_clim_pm25": 39.54
+      },
+      {
+        "station_id": "site_5423",
+        "station_idx": 106,
+        "is_gold_station": 1,
+        "station_clim_pm25": 30.5
+      },
+      {
+        "station_id": "site_5424",
+        "station_idx": 316,
+        "is_gold_station": 0,
+        "station_clim_pm25": 40.95
+      },
+      {
+        "station_id": "site_5446",
+        "station_idx": 362,
+        "is_gold_station": 0,
+        "station_clim_pm25": 41.17
+      },
+      {
+        "station_id": "site_5448",
+        "station_idx": 311,
+        "is_gold_station": 0,
+        "station_clim_pm25": 33.43
+      },
+      {
+        "station_id": "site_5449",
+        "station_idx": 268,
+        "is_gold_station": 0,
+        "station_clim_pm25": 58.42
+      },
+      {
+        "station_id": "site_5450",
+        "station_idx": 278,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.76
+      },
+      {
+        "station_id": "site_5451",
+        "station_idx": 260,
+        "is_gold_station": 0,
+        "station_clim_pm25": 43.77
+      },
+      {
+        "station_id": "site_5452",
+        "station_idx": 294,
+        "is_gold_station": 0,
+        "station_clim_pm25": 70.2
+      },
+      {
+        "station_id": "site_5453",
+        "station_idx": 234,
+        "is_gold_station": 0,
+        "station_clim_pm25": 53.95
+      },
+      {
+        "station_id": "site_5454",
+        "station_idx": 299,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.26
+      },
+      {
+        "station_id": "site_5455",
+        "station_idx": 261,
+        "is_gold_station": 0,
+        "station_clim_pm25": 50.42
+      },
+      {
+        "station_id": "site_5456",
+        "station_idx": 266,
+        "is_gold_station": 0,
+        "station_clim_pm25": 44.83
+      },
+      {
+        "station_id": "site_5457",
+        "station_idx": 283,
+        "is_gold_station": 0,
+        "station_clim_pm25": 46.78
+      },
+      {
+        "station_id": "site_5458",
+        "station_idx": 271,
+        "is_gold_station": 0,
+        "station_clim_pm25": 44.48
+      },
+      {
+        "station_id": "site_5459",
+        "station_idx": 151,
+        "is_gold_station": 1,
+        "station_clim_pm25": 76.62
+      },
+      {
+        "station_id": "site_5460",
+        "station_idx": 142,
+        "is_gold_station": 1,
+        "station_clim_pm25": 98.4
+      },
+      {
+        "station_id": "site_5461",
+        "station_idx": 141,
+        "is_gold_station": 1,
+        "station_clim_pm25": 71.25
+      },
+      {
+        "station_id": "site_5462",
+        "station_idx": 153,
+        "is_gold_station": 1,
+        "station_clim_pm25": 86.72
+      },
+      {
+        "station_id": "site_5463",
+        "station_idx": 160,
+        "is_gold_station": 1,
+        "station_clim_pm25": 74.77
+      },
+      {
+        "station_id": "site_5464",
+        "station_idx": 143,
+        "is_gold_station": 1,
+        "station_clim_pm25": 64.4
+      },
+      {
+        "station_id": "site_5465",
+        "station_idx": 149,
+        "is_gold_station": 1,
+        "station_clim_pm25": 89.45
+      },
+      {
+        "station_id": "site_5468",
+        "station_idx": 201,
+        "is_gold_station": 0,
+        "station_clim_pm25": 64.43
+      },
+      {
+        "station_id": "site_5469",
+        "station_idx": 196,
+        "is_gold_station": 0,
+        "station_clim_pm25": 73.44
+      },
+      {
+        "station_id": "site_5472",
+        "station_idx": 157,
+        "is_gold_station": 1,
+        "station_clim_pm25": 71.98
+      },
+      {
+        "station_id": "site_5474",
+        "station_idx": 145,
+        "is_gold_station": 1,
+        "station_clim_pm25": 88.4
+      },
+      {
+        "station_id": "site_5475",
+        "station_idx": 158,
+        "is_gold_station": 1,
+        "station_clim_pm25": 75.49
+      },
+      {
+        "station_id": "site_5476",
+        "station_idx": 317,
+        "is_gold_station": 0,
+        "station_clim_pm25": 176.0
+      },
+      {
+        "station_id": "site_5478",
+        "station_idx": 254,
+        "is_gold_station": 0,
+        "station_clim_pm25": 125.25
+      },
+      {
+        "station_id": "site_5479",
+        "station_idx": 277,
+        "is_gold_station": 0,
+        "station_clim_pm25": 204.75
+      },
+      {
+        "station_id": "site_5480",
+        "station_idx": 226,
+        "is_gold_station": 0,
+        "station_clim_pm25": 83.27
+      },
+      {
+        "station_id": "site_5481",
+        "station_idx": 286,
+        "is_gold_station": 0,
+        "station_clim_pm25": 146.25
+      },
+      {
+        "station_id": "site_5482",
+        "station_idx": 273,
+        "is_gold_station": 0,
+        "station_clim_pm25": 51.04
+      },
+      {
+        "station_id": "site_5483",
+        "station_idx": 185,
+        "is_gold_station": 0,
+        "station_clim_pm25": 60.65
+      },
+      {
+        "station_id": "site_5484",
+        "station_idx": 156,
+        "is_gold_station": 1,
+        "station_clim_pm25": 81.12
+      },
+      {
+        "station_id": "site_5485",
+        "station_idx": 280,
+        "is_gold_station": 0,
+        "station_clim_pm25": 134.5
+      },
+      {
+        "station_id": "site_5489",
+        "station_idx": 309,
+        "is_gold_station": 0,
+        "station_clim_pm25": 145.12
+      },
+      {
+        "station_id": "site_5490",
+        "station_idx": 265,
+        "is_gold_station": 0,
+        "station_clim_pm25": 129.5
+      },
+      {
+        "station_id": "site_5491",
+        "station_idx": 184,
+        "is_gold_station": 0,
+        "station_clim_pm25": 131.0
+      },
+      {
+        "station_id": "site_5500",
+        "station_idx": 190,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.18
+      },
+      {
+        "station_id": "site_5501",
+        "station_idx": 214,
+        "is_gold_station": 0,
+        "station_clim_pm25": 71.7
+      },
+      {
+        "station_id": "site_5503",
+        "station_idx": 216,
+        "is_gold_station": 0,
+        "station_clim_pm25": 24.9
+      },
+      {
+        "station_id": "site_5536",
+        "station_idx": 327,
+        "is_gold_station": 0,
+        "station_clim_pm25": 31.99
+      },
+      {
+        "station_id": "site_5537",
+        "station_idx": 231,
+        "is_gold_station": 0,
+        "station_clim_pm25": 86.24
+      },
+      {
+        "station_id": "site_5538",
+        "station_idx": 279,
+        "is_gold_station": 0,
+        "station_clim_pm25": 195.75
+      },
+      {
+        "station_id": "site_5539",
+        "station_idx": 285,
+        "is_gold_station": 0,
+        "station_clim_pm25": 176.38
+      },
+      {
+        "station_id": "site_5540",
+        "station_idx": 478,
+        "is_gold_station": 0,
+        "station_clim_pm25": 409.88
+      },
+      {
+        "station_id": "site_5541",
+        "station_idx": 252,
+        "is_gold_station": 0,
+        "station_clim_pm25": 195.5
+      },
+      {
+        "station_id": "site_5542",
+        "station_idx": 494,
+        "is_gold_station": 0,
+        "station_clim_pm25": 189.0
+      },
+      {
+        "station_id": "site_5543",
+        "station_idx": 245,
+        "is_gold_station": 0,
+        "station_clim_pm25": 180.5
+      },
+      {
+        "station_id": "site_5544",
+        "station_idx": 358,
+        "is_gold_station": 0,
+        "station_clim_pm25": 124.38
+      },
+      {
+        "station_id": "site_5545",
+        "station_idx": 269,
+        "is_gold_station": 0,
+        "station_clim_pm25": 210.75
+      },
+      {
+        "station_id": "site_5546",
+        "station_idx": 270,
+        "is_gold_station": 0,
+        "station_clim_pm25": 254.0
+      },
+      {
+        "station_id": "site_5547",
+        "station_idx": 276,
+        "is_gold_station": 0,
+        "station_clim_pm25": 132.38
+      },
+      {
+        "station_id": "site_5548",
+        "station_idx": 244,
+        "is_gold_station": 0,
+        "station_clim_pm25": 186.62
+      },
+      {
+        "station_id": "site_5549",
+        "station_idx": 274,
+        "is_gold_station": 0,
+        "station_clim_pm25": 257.62
+      },
+      {
+        "station_id": "site_5550",
+        "station_idx": 355,
+        "is_gold_station": 0,
+        "station_clim_pm25": 32.5
+      },
+      {
+        "station_id": "site_5551",
+        "station_idx": 287,
+        "is_gold_station": 0,
+        "station_clim_pm25": 244.12
+      },
+      {
+        "station_id": "site_5552",
+        "station_idx": 308,
+        "is_gold_station": 0,
+        "station_clim_pm25": 168.0
+      },
+      {
+        "station_id": "site_5553",
+        "station_idx": 303,
+        "is_gold_station": 0,
+        "station_clim_pm25": 224.75
+      },
+      {
+        "station_id": "site_5554",
+        "station_idx": 232,
+        "is_gold_station": 0,
+        "station_clim_pm25": 85.45
+      },
+      {
+        "station_id": "site_5555",
+        "station_idx": 241,
+        "is_gold_station": 0,
+        "station_clim_pm25": 66.36
+      },
+      {
+        "station_id": "site_5556",
+        "station_idx": 250,
+        "is_gold_station": 0,
+        "station_clim_pm25": 90.62
+      },
+      {
+        "station_id": "site_5582",
+        "station_idx": 243,
+        "is_gold_station": 0,
+        "station_clim_pm25": 178.5
+      },
+      {
+        "station_id": "site_5583",
+        "station_idx": 262,
+        "is_gold_station": 0,
+        "station_clim_pm25": 67.4
+      },
+      {
+        "station_id": "site_5584",
+        "station_idx": 307,
+        "is_gold_station": 0,
+        "station_clim_pm25": 62.84
+      },
+      {
+        "station_id": "site_5585",
+        "station_idx": 282,
+        "is_gold_station": 0,
+        "station_clim_pm25": 109.0
+      },
+      {
+        "station_id": "site_5586",
+        "station_idx": 251,
+        "is_gold_station": 0,
+        "station_clim_pm25": 152.5
+      },
+      {
+        "station_id": "site_5587",
+        "station_idx": 293,
+        "is_gold_station": 0,
+        "station_clim_pm25": 150.35
+      },
+      {
+        "station_id": "site_5590",
+        "station_idx": 389,
+        "is_gold_station": 0,
+        "station_clim_pm25": 13.21
+      },
+      {
+        "station_id": "site_5594",
+        "station_idx": 301,
+        "is_gold_station": 0,
+        "station_clim_pm25": 98.45
+      },
+      {
+        "station_id": "site_5595",
+        "station_idx": 298,
+        "is_gold_station": 0,
+        "station_clim_pm25": 23.59
+      },
+      {
+        "station_id": "site_5596",
+        "station_idx": 304,
+        "is_gold_station": 0,
+        "station_clim_pm25": 32.96
+      },
+      {
+        "station_id": "site_5597",
+        "station_idx": 339,
+        "is_gold_station": 0,
+        "station_clim_pm25": 28.43
+      },
+      {
+        "station_id": "site_5598",
+        "station_idx": 328,
+        "is_gold_station": 0,
+        "station_clim_pm25": 40.16
+      },
+      {
+        "station_id": "site_5599",
+        "station_idx": 318,
+        "is_gold_station": 0,
+        "station_clim_pm25": 34.91
+      },
+      {
+        "station_id": "site_5600",
+        "station_idx": 296,
+        "is_gold_station": 0,
+        "station_clim_pm25": 42.6
+      },
+      {
+        "station_id": "site_5601",
+        "station_idx": 292,
+        "is_gold_station": 0,
+        "station_clim_pm25": 66.74
+      },
+      {
+        "station_id": "site_5602",
+        "station_idx": 360,
+        "is_gold_station": 0,
+        "station_clim_pm25": 26.42
+      },
+      {
+        "station_id": "site_5603",
+        "station_idx": 295,
+        "is_gold_station": 0,
+        "station_clim_pm25": 80.96
+      },
+      {
+        "station_id": "site_5604",
+        "station_idx": 310,
+        "is_gold_station": 0,
+        "station_clim_pm25": 36.37
+      },
+      {
+        "station_id": "site_5605",
+        "station_idx": 495,
+        "is_gold_station": 0,
+        "station_clim_pm25": 50.33
+      },
+      {
+        "station_id": "site_5606",
+        "station_idx": 423,
+        "is_gold_station": 0,
+        "station_clim_pm25": 25.33
+      },
+      {
+        "station_id": "site_5607",
+        "station_idx": 480,
+        "is_gold_station": 0,
+        "station_clim_pm25": 36.95
+      },
+      {
+        "station_id": "site_5608",
+        "station_idx": 497,
+        "is_gold_station": 0,
+        "station_clim_pm25": 43.99
+      },
+      {
+        "station_id": "site_5609",
+        "station_idx": 509,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5610",
+        "station_idx": 514,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5611",
+        "station_idx": 476,
+        "is_gold_station": 0,
+        "station_clim_pm25": 20.1
+      },
+      {
+        "station_id": "site_5613",
+        "station_idx": 284,
+        "is_gold_station": 0,
+        "station_clim_pm25": 78.25
+      },
+      {
+        "station_id": "site_5614",
+        "station_idx": 515,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5615",
+        "station_idx": 487,
+        "is_gold_station": 0,
+        "station_clim_pm25": 51.25
+      },
+      {
+        "station_id": "site_5616",
+        "station_idx": 519,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5619",
+        "station_idx": 488,
+        "is_gold_station": 0,
+        "station_clim_pm25": 27.89
+      },
+      {
+        "station_id": "site_5620",
+        "station_idx": 290,
+        "is_gold_station": 0,
+        "station_clim_pm25": 79.65
+      },
+      {
+        "station_id": "site_5621",
+        "station_idx": 477,
+        "is_gold_station": 0,
+        "station_clim_pm25": 33.17
+      },
+      {
+        "station_id": "site_5622",
+        "station_idx": 481,
+        "is_gold_station": 0,
+        "station_clim_pm25": 40.97
+      },
+      {
+        "station_id": "site_5623",
+        "station_idx": 490,
+        "is_gold_station": 0,
+        "station_clim_pm25": 41.92
+      },
+      {
+        "station_id": "site_5624",
+        "station_idx": 418,
+        "is_gold_station": 0,
+        "station_clim_pm25": 18.76
+      },
+      {
+        "station_id": "site_5625",
+        "station_idx": 352,
+        "is_gold_station": 0,
+        "station_clim_pm25": 23.03
+      },
+      {
+        "station_id": "site_5626",
+        "station_idx": 472,
+        "is_gold_station": 0,
+        "station_clim_pm25": 18.46
+      },
+      {
+        "station_id": "site_5627",
+        "station_idx": 518,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5628",
+        "station_idx": 341,
+        "is_gold_station": 0,
+        "station_clim_pm25": 67.45
+      },
+      {
+        "station_id": "site_5630",
+        "station_idx": 511,
+        "is_gold_station": 0,
+        "station_clim_pm25": 36.25
+      },
+      {
+        "station_id": "site_5632",
+        "station_idx": 320,
+        "is_gold_station": 0,
+        "station_clim_pm25": 22.69
+      },
+      {
+        "station_id": "site_5638",
+        "station_idx": 443,
+        "is_gold_station": 0,
+        "station_clim_pm25": 29.03
+      },
+      {
+        "station_id": "site_5650",
+        "station_idx": 297,
+        "is_gold_station": 0,
+        "station_clim_pm25": 97.0
+      },
+      {
+        "station_id": "site_5651",
+        "station_idx": 396,
+        "is_gold_station": 0,
+        "station_clim_pm25": 117.07
+      },
+      {
+        "station_id": "site_5652",
+        "station_idx": 345,
+        "is_gold_station": 0,
+        "station_clim_pm25": 69.16
+      },
+      {
+        "station_id": "site_5653",
+        "station_idx": 372,
+        "is_gold_station": 0,
+        "station_clim_pm25": 48.71
+      },
+      {
+        "station_id": "site_5654",
+        "station_idx": 350,
+        "is_gold_station": 0,
+        "station_clim_pm25": 51.78
+      },
+      {
+        "station_id": "site_5655",
+        "station_idx": 381,
+        "is_gold_station": 0,
+        "station_clim_pm25": 64.29
+      },
+      {
+        "station_id": "site_5656",
+        "station_idx": 403,
+        "is_gold_station": 0,
+        "station_clim_pm25": 29.38
+      },
+      {
+        "station_id": "site_5657",
+        "station_idx": 394,
+        "is_gold_station": 0,
+        "station_clim_pm25": 16.74
+      },
+      {
+        "station_id": "site_5658",
+        "station_idx": 305,
+        "is_gold_station": 0,
+        "station_clim_pm25": 26.5
+      },
+      {
+        "station_id": "site_5659",
+        "station_idx": 347,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.38
+      },
+      {
+        "station_id": "site_5660",
+        "station_idx": 319,
+        "is_gold_station": 0,
+        "station_clim_pm25": 82.78
+      },
+      {
+        "station_id": "site_5661",
+        "station_idx": 313,
+        "is_gold_station": 0,
+        "station_clim_pm25": 182.0
+      },
+      {
+        "station_id": "site_5662",
+        "station_idx": 314,
+        "is_gold_station": 0,
+        "station_clim_pm25": 66.25
+      },
+      {
+        "station_id": "site_5664",
+        "station_idx": 400,
+        "is_gold_station": 0,
+        "station_clim_pm25": 82.47
+      },
+      {
+        "station_id": "site_5665",
+        "station_idx": 357,
+        "is_gold_station": 0,
+        "station_clim_pm25": 37.45
+      },
+      {
+        "station_id": "site_5666",
+        "station_idx": 425,
+        "is_gold_station": 0,
+        "station_clim_pm25": 25.79
+      },
+      {
+        "station_id": "site_5667",
+        "station_idx": 322,
+        "is_gold_station": 0,
+        "station_clim_pm25": 181.25
+      },
+      {
+        "station_id": "site_5668",
+        "station_idx": 361,
+        "is_gold_station": 0,
+        "station_clim_pm25": 135.75
+      },
+      {
+        "station_id": "site_5669",
+        "station_idx": 415,
+        "is_gold_station": 0,
+        "station_clim_pm25": 168.0
+      },
+      {
+        "station_id": "site_5670",
+        "station_idx": 321,
+        "is_gold_station": 0,
+        "station_clim_pm25": 103.29
+      },
+      {
+        "station_id": "site_5671",
+        "station_idx": 344,
+        "is_gold_station": 0,
+        "station_clim_pm25": 112.54
+      },
+      {
+        "station_id": "site_5672",
+        "station_idx": 368,
+        "is_gold_station": 0,
+        "station_clim_pm25": 105.35
+      },
+      {
+        "station_id": "site_5673",
+        "station_idx": 332,
+        "is_gold_station": 0,
+        "station_clim_pm25": 78.15
+      },
+      {
+        "station_id": "site_5674",
+        "station_idx": 333,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.34
+      },
+      {
+        "station_id": "site_5675",
+        "station_idx": 325,
+        "is_gold_station": 0,
+        "station_clim_pm25": 111.52
+      },
+      {
+        "station_id": "site_5676",
+        "station_idx": 356,
+        "is_gold_station": 0,
+        "station_clim_pm25": 68.67
+      },
+      {
+        "station_id": "site_5678",
+        "station_idx": 441,
+        "is_gold_station": 0,
+        "station_clim_pm25": 46.24
+      },
+      {
+        "station_id": "site_5679",
+        "station_idx": 383,
+        "is_gold_station": 0,
+        "station_clim_pm25": 16.08
+      },
+      {
+        "station_id": "site_5680",
+        "station_idx": 335,
+        "is_gold_station": 0,
+        "station_clim_pm25": 18.47
+      },
+      {
+        "station_id": "site_5681",
+        "station_idx": 401,
+        "is_gold_station": 0,
+        "station_clim_pm25": 47.88
+      },
+      {
+        "station_id": "site_5683",
+        "station_idx": 342,
+        "is_gold_station": 0,
+        "station_clim_pm25": 94.25
+      },
+      {
+        "station_id": "site_5684",
+        "station_idx": 374,
+        "is_gold_station": 0,
+        "station_clim_pm25": 14.91
+      },
+      {
+        "station_id": "site_5686",
+        "station_idx": 411,
+        "is_gold_station": 0,
+        "station_clim_pm25": 30.34
+      },
+      {
+        "station_id": "site_5687",
+        "station_idx": 455,
+        "is_gold_station": 0,
+        "station_clim_pm25": 82.8
+      },
+      {
+        "station_id": "site_5689",
+        "station_idx": 370,
+        "is_gold_station": 0,
+        "station_clim_pm25": 47.39
+      },
+      {
+        "station_id": "site_5690",
+        "station_idx": 348,
+        "is_gold_station": 0,
+        "station_clim_pm25": 33.5
+      },
+      {
+        "station_id": "site_5691",
+        "station_idx": 482,
+        "is_gold_station": 0,
+        "station_clim_pm25": 25.65
+      },
+      {
+        "station_id": "site_5692",
+        "station_idx": 473,
+        "is_gold_station": 0,
+        "station_clim_pm25": 54.65
+      },
+      {
+        "station_id": "site_5693",
+        "station_idx": 408,
+        "is_gold_station": 0,
+        "station_clim_pm25": 37.19
+      },
+      {
+        "station_id": "site_5694",
+        "station_idx": 330,
+        "is_gold_station": 0,
+        "station_clim_pm25": 46.0
+      },
+      {
+        "station_id": "site_5695",
+        "station_idx": 338,
+        "is_gold_station": 0,
+        "station_clim_pm25": 156.0
+      },
+      {
+        "station_id": "site_5696",
+        "station_idx": 336,
+        "is_gold_station": 0,
+        "station_clim_pm25": 115.62
+      },
+      {
+        "station_id": "site_5699",
+        "station_idx": 373,
+        "is_gold_station": 0,
+        "station_clim_pm25": 105.75
+      },
+      {
+        "station_id": "site_5700",
+        "station_idx": 384,
+        "is_gold_station": 0,
+        "station_clim_pm25": 164.5
+      },
+      {
+        "station_id": "site_5701",
+        "station_idx": 324,
+        "is_gold_station": 0,
+        "station_clim_pm25": 144.25
+      },
+      {
+        "station_id": "site_5702",
+        "station_idx": 375,
+        "is_gold_station": 0,
+        "station_clim_pm25": 107.0
+      },
+      {
+        "station_id": "site_5703",
+        "station_idx": 367,
+        "is_gold_station": 0,
+        "station_clim_pm25": 48.83
+      },
+      {
+        "station_id": "site_5704",
+        "station_idx": 414,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.92
+      },
+      {
+        "station_id": "site_5705",
+        "station_idx": 378,
+        "is_gold_station": 0,
+        "station_clim_pm25": 38.0
+      },
+      {
+        "station_id": "site_5706",
+        "station_idx": 369,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.5
+      },
+      {
+        "station_id": "site_5707",
+        "station_idx": 329,
+        "is_gold_station": 0,
+        "station_clim_pm25": 163.5
+      },
+      {
+        "station_id": "site_5708",
+        "station_idx": 379,
+        "is_gold_station": 0,
+        "station_clim_pm25": 90.5
+      },
+      {
+        "station_id": "site_5710",
+        "station_idx": 492,
+        "is_gold_station": 0,
+        "station_clim_pm25": 45.84
+      },
+      {
+        "station_id": "site_5711",
+        "station_idx": 359,
+        "is_gold_station": 0,
+        "station_clim_pm25": 79.5
+      },
+      {
+        "station_id": "site_5712",
+        "station_idx": 364,
+        "is_gold_station": 0,
+        "station_clim_pm25": 111.38
+      },
+      {
+        "station_id": "site_5713",
+        "station_idx": 346,
+        "is_gold_station": 0,
+        "station_clim_pm25": 99.75
+      },
+      {
+        "station_id": "site_5714",
+        "station_idx": 351,
+        "is_gold_station": 0,
+        "station_clim_pm25": 33.25
+      },
+      {
+        "station_id": "site_5715",
+        "station_idx": 380,
+        "is_gold_station": 0,
+        "station_clim_pm25": 200.0
+      },
+      {
+        "station_id": "site_5716",
+        "station_idx": 387,
+        "is_gold_station": 0,
+        "station_clim_pm25": 72.0
+      },
+      {
+        "station_id": "site_5717",
+        "station_idx": 337,
+        "is_gold_station": 0,
+        "station_clim_pm25": 130.75
+      },
+      {
+        "station_id": "site_5718",
+        "station_idx": 385,
+        "is_gold_station": 0,
+        "station_clim_pm25": 77.0
+      },
+      {
+        "station_id": "site_5719",
+        "station_idx": 386,
+        "is_gold_station": 0,
+        "station_clim_pm25": 104.0
+      },
+      {
+        "station_id": "site_5720",
+        "station_idx": 353,
+        "is_gold_station": 0,
+        "station_clim_pm25": 85.5
+      },
+      {
+        "station_id": "site_5721",
+        "station_idx": 349,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.75
+      },
+      {
+        "station_id": "site_5722",
+        "station_idx": 343,
+        "is_gold_station": 0,
+        "station_clim_pm25": 101.0
+      },
+      {
+        "station_id": "site_5723",
+        "station_idx": 398,
+        "is_gold_station": 0,
+        "station_clim_pm25": 45.75
+      },
+      {
+        "station_id": "site_5724",
+        "station_idx": 354,
+        "is_gold_station": 0,
+        "station_clim_pm25": 108.0
+      },
+      {
+        "station_id": "site_5725",
+        "station_idx": 366,
+        "is_gold_station": 0,
+        "station_clim_pm25": 104.12
+      },
+      {
+        "station_id": "site_5726",
+        "station_idx": 363,
+        "is_gold_station": 0,
+        "station_clim_pm25": 64.75
+      },
+      {
+        "station_id": "site_5727",
+        "station_idx": 377,
+        "is_gold_station": 0,
+        "station_clim_pm25": 122.12
+      },
+      {
+        "station_id": "site_5728",
+        "station_idx": 405,
+        "is_gold_station": 0,
+        "station_clim_pm25": 138.5
+      },
+      {
+        "station_id": "site_5729",
+        "station_idx": 434,
+        "is_gold_station": 0,
+        "station_clim_pm25": 49.17
+      },
+      {
+        "station_id": "site_5763",
+        "station_idx": 447,
+        "is_gold_station": 0,
+        "station_clim_pm25": 119.58
+      },
+      {
+        "station_id": "site_5764",
+        "station_idx": 421,
+        "is_gold_station": 0,
+        "station_clim_pm25": 92.65
+      },
+      {
+        "station_id": "site_5765",
+        "station_idx": 422,
+        "is_gold_station": 0,
+        "station_clim_pm25": 114.35
+      },
+      {
+        "station_id": "site_5766",
+        "station_idx": 458,
+        "is_gold_station": 0,
+        "station_clim_pm25": 51.26
+      },
+      {
+        "station_id": "site_5767",
+        "station_idx": 430,
+        "is_gold_station": 0,
+        "station_clim_pm25": 83.78
+      },
+      {
+        "station_id": "site_5768",
+        "station_idx": 407,
+        "is_gold_station": 0,
+        "station_clim_pm25": 52.44
+      },
+      {
+        "station_id": "site_5769",
+        "station_idx": 449,
+        "is_gold_station": 0,
+        "station_clim_pm25": 72.08
+      },
+      {
+        "station_id": "site_5770",
+        "station_idx": 404,
+        "is_gold_station": 0,
+        "station_clim_pm25": 120.25
+      },
+      {
+        "station_id": "site_5771",
+        "station_idx": 382,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.75
+      },
+      {
+        "station_id": "site_5772",
+        "station_idx": 371,
+        "is_gold_station": 0,
+        "station_clim_pm25": 88.0
+      },
+      {
+        "station_id": "site_5773",
+        "station_idx": 376,
+        "is_gold_station": 0,
+        "station_clim_pm25": 44.5
+      },
+      {
+        "station_id": "site_5774",
+        "station_idx": 435,
+        "is_gold_station": 0,
+        "station_clim_pm25": 67.04
+      },
+      {
+        "station_id": "site_5775",
+        "station_idx": 391,
+        "is_gold_station": 0,
+        "station_clim_pm25": 84.75
+      },
+      {
+        "station_id": "site_5776",
+        "station_idx": 406,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.78
+      },
+      {
+        "station_id": "site_5777",
+        "station_idx": 416,
+        "is_gold_station": 0,
+        "station_clim_pm25": 74.28
+      },
+      {
+        "station_id": "site_5778",
+        "station_idx": 393,
+        "is_gold_station": 0,
+        "station_clim_pm25": 70.0
+      },
+      {
+        "station_id": "site_5779",
+        "station_idx": 399,
+        "is_gold_station": 0,
+        "station_clim_pm25": 61.33
+      },
+      {
+        "station_id": "site_5780",
+        "station_idx": 426,
+        "is_gold_station": 0,
+        "station_clim_pm25": 54.99
+      },
+      {
+        "station_id": "site_5781",
+        "station_idx": 433,
+        "is_gold_station": 0,
+        "station_clim_pm25": 74.67
+      },
+      {
+        "station_id": "site_5782",
+        "station_idx": 420,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.47
+      },
+      {
+        "station_id": "site_5783",
+        "station_idx": 431,
+        "is_gold_station": 0,
+        "station_clim_pm25": 57.16
+      },
+      {
+        "station_id": "site_5784",
+        "station_idx": 410,
+        "is_gold_station": 0,
+        "station_clim_pm25": 53.01
+      },
+      {
+        "station_id": "site_5785",
+        "station_idx": 456,
+        "is_gold_station": 0,
+        "station_clim_pm25": 62.25
+      },
+      {
+        "station_id": "site_5786",
+        "station_idx": 392,
+        "is_gold_station": 0,
+        "station_clim_pm25": 54.18
+      },
+      {
+        "station_id": "site_5787",
+        "station_idx": 397,
+        "is_gold_station": 0,
+        "station_clim_pm25": 79.02
+      },
+      {
+        "station_id": "site_5788",
+        "station_idx": 432,
+        "is_gold_station": 0,
+        "station_clim_pm25": 132.4
+      },
+      {
+        "station_id": "site_5789",
+        "station_idx": 459,
+        "is_gold_station": 0,
+        "station_clim_pm25": 57.37
+      },
+      {
+        "station_id": "site_5790",
+        "station_idx": 419,
+        "is_gold_station": 0,
+        "station_clim_pm25": 50.18
+      },
+      {
+        "station_id": "site_5791",
+        "station_idx": 460,
+        "is_gold_station": 0,
+        "station_clim_pm25": 59.47
+      },
+      {
+        "station_id": "site_5792",
+        "station_idx": 395,
+        "is_gold_station": 0,
+        "station_clim_pm25": 89.28
+      },
+      {
+        "station_id": "site_5793",
+        "station_idx": 446,
+        "is_gold_station": 0,
+        "station_clim_pm25": 75.39
+      },
+      {
+        "station_id": "site_5794",
+        "station_idx": 474,
+        "is_gold_station": 0,
+        "station_clim_pm25": 66.28
+      },
+      {
+        "station_id": "site_5795",
+        "station_idx": 454,
+        "is_gold_station": 0,
+        "station_clim_pm25": 52.6
+      },
+      {
+        "station_id": "site_5796",
+        "station_idx": 402,
+        "is_gold_station": 0,
+        "station_clim_pm25": 98.59
+      },
+      {
+        "station_id": "site_5797",
+        "station_idx": 457,
+        "is_gold_station": 0,
+        "station_clim_pm25": 56.34
+      },
+      {
+        "station_id": "site_5798",
+        "station_idx": 412,
+        "is_gold_station": 0,
+        "station_clim_pm25": 100.34
+      },
+      {
+        "station_id": "site_5799",
+        "station_idx": 440,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.61
+      },
+      {
+        "station_id": "site_5800",
+        "station_idx": 417,
+        "is_gold_station": 0,
+        "station_clim_pm25": 51.53
+      },
+      {
+        "station_id": "site_5801",
+        "station_idx": 450,
+        "is_gold_station": 0,
+        "station_clim_pm25": 91.06
+      },
+      {
+        "station_id": "site_5802",
+        "station_idx": 442,
+        "is_gold_station": 0,
+        "station_clim_pm25": 63.49
+      },
+      {
+        "station_id": "site_5803",
+        "station_idx": 462,
+        "is_gold_station": 0,
+        "station_clim_pm25": 96.3
+      },
+      {
+        "station_id": "site_5804",
+        "station_idx": 413,
+        "is_gold_station": 0,
+        "station_clim_pm25": 47.97
+      },
+      {
+        "station_id": "site_5805",
+        "station_idx": 428,
+        "is_gold_station": 0,
+        "station_clim_pm25": 72.17
+      },
+      {
+        "station_id": "site_5806",
+        "station_idx": 436,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.58
+      },
+      {
+        "station_id": "site_5807",
+        "station_idx": 437,
+        "is_gold_station": 0,
+        "station_clim_pm25": 66.85
+      },
+      {
+        "station_id": "site_5808",
+        "station_idx": 448,
+        "is_gold_station": 0,
+        "station_clim_pm25": 68.37
+      },
+      {
+        "station_id": "site_5809",
+        "station_idx": 467,
+        "is_gold_station": 0,
+        "station_clim_pm25": 136.05
+      },
+      {
+        "station_id": "site_5810",
+        "station_idx": 424,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.1
+      },
+      {
+        "station_id": "site_5811",
+        "station_idx": 429,
+        "is_gold_station": 0,
+        "station_clim_pm25": 57.37
+      },
+      {
+        "station_id": "site_5812",
+        "station_idx": 427,
+        "is_gold_station": 0,
+        "station_clim_pm25": 95.56
+      },
+      {
+        "station_id": "site_5813",
+        "station_idx": 438,
+        "is_gold_station": 0,
+        "station_clim_pm25": 96.15
+      },
+      {
+        "station_id": "site_5814",
+        "station_idx": 409,
+        "is_gold_station": 0,
+        "station_clim_pm25": 71.92
+      },
+      {
+        "station_id": "site_5815",
+        "station_idx": 445,
+        "is_gold_station": 0,
+        "station_clim_pm25": 80.22
+      },
+      {
+        "station_id": "site_5816",
+        "station_idx": 439,
+        "is_gold_station": 0,
+        "station_clim_pm25": 80.5
+      },
+      {
+        "station_id": "site_5817",
+        "station_idx": 464,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.5
+      },
+      {
+        "station_id": "site_5848",
+        "station_idx": 453,
+        "is_gold_station": 0,
+        "station_clim_pm25": 32.43
+      },
+      {
+        "station_id": "site_5849",
+        "station_idx": 452,
+        "is_gold_station": 0,
+        "station_clim_pm25": 41.74
+      },
+      {
+        "station_id": "site_5850",
+        "station_idx": 451,
+        "is_gold_station": 0,
+        "station_clim_pm25": 70.38
+      },
+      {
+        "station_id": "site_5851",
+        "station_idx": 444,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.5
+      },
+      {
+        "station_id": "site_5854",
+        "station_idx": 489,
+        "is_gold_station": 0,
+        "station_clim_pm25": 84.61
+      },
+      {
+        "station_id": "site_5855",
+        "station_idx": 502,
+        "is_gold_station": 0,
+        "station_clim_pm25": 65.15
+      },
+      {
+        "station_id": "site_5857",
+        "station_idx": 513,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5937",
+        "station_idx": 465,
+        "is_gold_station": 0,
+        "station_clim_pm25": 135.25
+      },
+      {
+        "station_id": "site_5938",
+        "station_idx": 461,
+        "is_gold_station": 0,
+        "station_clim_pm25": 76.38
+      },
+      {
+        "station_id": "site_5939",
+        "station_idx": 463,
+        "is_gold_station": 0,
+        "station_clim_pm25": 97.5
+      },
+      {
+        "station_id": "site_5940",
+        "station_idx": 469,
+        "is_gold_station": 0,
+        "station_clim_pm25": 126.88
+      },
+      {
+        "station_id": "site_5941",
+        "station_idx": 466,
+        "is_gold_station": 0,
+        "station_clim_pm25": 132.5
+      },
+      {
+        "station_id": "site_5942",
+        "station_idx": 471,
+        "is_gold_station": 0,
+        "station_clim_pm25": 97.38
+      },
+      {
+        "station_id": "site_5943",
+        "station_idx": 468,
+        "is_gold_station": 0,
+        "station_clim_pm25": 126.5
+      },
+      {
+        "station_id": "site_5959",
+        "station_idx": 479,
+        "is_gold_station": 0,
+        "station_clim_pm25": 122.58
+      },
+      {
+        "station_id": "site_5960",
+        "station_idx": 470,
+        "is_gold_station": 0,
+        "station_clim_pm25": 60.33
+      },
+      {
+        "station_id": "site_5961",
+        "station_idx": 491,
+        "is_gold_station": 0,
+        "station_clim_pm25": 105.83
+      },
+      {
+        "station_id": "site_5962",
+        "station_idx": 485,
+        "is_gold_station": 0,
+        "station_clim_pm25": 81.7
+      },
+      {
+        "station_id": "site_5963",
+        "station_idx": 484,
+        "is_gold_station": 0,
+        "station_clim_pm25": 78.72
+      },
+      {
+        "station_id": "site_5964",
+        "station_idx": 475,
+        "is_gold_station": 0,
+        "station_clim_pm25": 73.15
+      },
+      {
+        "station_id": "site_5965",
+        "station_idx": 483,
+        "is_gold_station": 0,
+        "station_clim_pm25": 46.75
+      },
+      {
+        "station_id": "site_5978",
+        "station_idx": 512,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5979",
+        "station_idx": 503,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5981",
+        "station_idx": 501,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5982",
+        "station_idx": 486,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5983",
+        "station_idx": 493,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5985",
+        "station_idx": 496,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5986",
+        "station_idx": 500,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5988",
+        "station_idx": 498,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5989",
+        "station_idx": 499,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5995",
+        "station_idx": 504,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5996",
+        "station_idx": 507,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5997",
+        "station_idx": 510,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_5998",
+        "station_idx": 505,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_6008",
+        "station_idx": 506,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_6009",
+        "station_idx": 508,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      },
+      {
+        "station_id": "site_6011",
+        "station_idx": 517,
+        "is_gold_station": 0,
+        "station_clim_pm25": 55.0
+      }
+    ]
+  }
+}

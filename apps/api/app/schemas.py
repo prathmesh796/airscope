@@ -32,6 +32,13 @@ class ForecastResponse(BaseModel):
     generated_at: datetime
 
 
+class LiveOverrideRequest(BaseModel):
+    city: str = Field(min_length=1, max_length=120)
+    current_pm25: float | None = Field(default=None, ge=0.0, le=1500.0)
+    pm25_24h_mean: float | None = Field(default=None, ge=0.0, le=1500.0)
+    use_live_open_meteo: bool = True
+
+
 class AnalyticsOverview(BaseModel):
     city: str
     start: datetime

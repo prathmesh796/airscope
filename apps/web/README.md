@@ -16,6 +16,21 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## API connection
+
+The dashboard, forecasts, and location coverage pages call the Airscope model
+API directly. By default, the frontend expects the API at
+`http://localhost:8000`. Set `NEXT_PUBLIC_AIRSCOPE_API_URL` in `.env.local` to
+override the API origin:
+
+```env
+NEXT_PUBLIC_AIRSCOPE_API_URL=http://localhost:8000
+```
+
+The API must allow browser requests from the frontend origin. Analytics also
+requires the API's `AQI_ANALYTICS_URL` upstream to be configured; otherwise
+the analytics page displays the API error instead of sample data.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

@@ -15,6 +15,7 @@ import {
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
+import { AirQualityProvider } from "@/lib/air-quality-context";
 
 const workspaceLinks = [
   { label: "Overview", href: "/", icon: Grid2X2 },
@@ -106,7 +107,7 @@ export function WorkspaceShell({ children }: { children: ReactNode }) {
             <div className="top-avatar">AS</div>
           </div>
         </header>
-        {children}
+        <AirQualityProvider>{children}</AirQualityProvider>
       </main>
     </div>
   );

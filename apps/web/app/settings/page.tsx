@@ -2,10 +2,12 @@
 
 import { useState } from "react";
 import { Bell, ChevronRight, MapPin, ShieldCheck, UserRound } from "lucide-react";
+import { useAirQuality } from "@/lib/air-quality-context";
 
 export default function SettingsPage() {
   const [alertsEnabled, setAlertsEnabled] = useState(true);
   const [dailySummary, setDailySummary] = useState(false);
+  const { cities, selectedCity, setSelectedCity, loadingCities, error } = useAirQuality();
 
   return (
     <div className="dashboard">
@@ -15,7 +17,7 @@ export default function SettingsPage() {
           <h1>Settings</h1>
           <p>Personalize your air quality workspace and notifications.</p>
         </div>
-        <span className="data-note"><span className="note-dot" /> Changes save automatically</span>
+        <span className="data-note"><span className="note-dot" /> Location selection applies across pages</span>
       </section>
 
       <section className="settings-layout">
@@ -34,9 +36,23 @@ export default function SettingsPage() {
           </section>
 
           <section className="panel settings-section" id="locations">
-            <div className="settings-section-heading"><div><div className="section-title">Saved locations</div><div className="section-subtitle">Choose the city shown first in your workspace</div></div><button className="outline-action" type="button"><MapPin size={14} /> Add location</button></div>
-            <div className="saved-location-row"><span className="saved-location-icon"><MapPin size={16} /></span><span><strong>New Delhi</strong><small>Delhi, India · Primary location</small></span><span className="primary-location">PRIMARY</span></div>
-            <div className="saved-location-row"><span className="saved-location-icon"><MapPin size={16} /></span><span><strong>Mumbai</strong><small>Maharashtra, India</small></span><button className="subtle-menu" type="button" aria-label="Mumbai location options">···</button></div>
+            <div className="settings-section-heading"><div><div className="section-title">Model registry locations</div><div className="section-subtitle">Choose the location used across forecast screens</div></div></div>
+            {error && <div className="api-status api-error" role="alert">{error}</div>}
+            {loadingCities && <div className="api-status" role="status">Loading locations…</div>}
+            {!loadingCities && cities.length === 0 && !error && <div className="api-status">The API has no supported locations yet.</div>}
+            {cities.map((city) => (
+              <button
+                className="saved-location-row location-choice"
+                key={city.city}
+                type="button"
+                aria-pressed={selectedCity?.city === city.city}
+                onClick={() => setSelectedCity(city.city)}
+              >
+                <span className="saved-location-icon"><MapPin size={16} /></span>
+                <span><strong>{city.city}</strong><small>{city.n_stations} stations · {city.latitude == null || city.longitude == null ? "coordinates unavailable" : `${city.latitude.toFixed(3)}, ${city.longitude.toFixed(3)}`}</small></span>
+                {selectedCity?.city === city.city && <span className="primary-location">SELECTED</span>}
+              </button>
+            ))}
           </section>
 
           <section className="panel settings-section" id="notifications">
@@ -51,7 +67,7 @@ export default function SettingsPage() {
           </section>
         </div>
       </section>
-      <footer className="dashboard-footer"><span>Airscope <span className="footer-dot">·</span> Understand your air, make healthier choices.</span><span>Demo dashboard · AQI values are illustrative and not for health decisions.</span></footer>
+      <footer className="dashboard-footer"><span>Airscope <span className="footer-dot">·</span> Understand your air, make healthier choices.</span><span>Location and forecast data come from the configured API.</span></footer>
     </div>
   );
 }

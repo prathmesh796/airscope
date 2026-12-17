@@ -1,28 +1,105 @@
 "use client";
 
-import { useState } from "react";
-import { ArrowDownRight, ArrowUpRight, Download, Info } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Download, RefreshCw } from "lucide-react";
 
-const pollutantData = [
-  { name: "PM2.5", label: "Fine particulate matter", concentration: "68.2", unit: "µg/m³", progress: 68, color: "#e8996c", change: -8.4 },
-  { name: "PM10", label: "Coarse particulate matter", concentration: "112.6", unit: "µg/m³", progress: 56, color: "#e2b65f", change: -4.2 },
-  { name: "NO₂", label: "Nitrogen dioxide", concentration: "24.8", unit: "µg/m³", progress: 31, color: "#79aaa0", change: 2.1 },
-  { name: "CO", label: "Carbon monoxide", concentration: "0.7", unit: "mg/m³", progress: 18, color: "#8293c2", change: -1.6 },
-  { name: "O₃", label: "Ground-level ozone", concentration: "31.4", unit: "µg/m³", progress: 39, color: "#9b8cb9", change: 5.3 },
-  { name: "SO₂", label: "Sulfur dioxide", concentration: "8.6", unit: "µg/m³", progress: 11, color: "#79a677", change: -2.8 },
+import { useAirQuality } from "@/lib/air-quality-context";
+import {
+  apiGet,
+  formatTimestamp,
+  getAnalyticsQuery,
+  type AnalyticsOverview,
+  type AnalyticsPollutants,
+  type AnalyticsTrends,
+} from "@/lib/airscope-api";
+
+const periods = [
+  { label: "24 hours", days: 1 },
+  { label: "7 days", days: 7 },
+  { label: "30 days", days: 30 },
 ];
 
-const trendPoints: Record<string, string> = {
-  "24 hours": "0,72 40,61 80,67 120,51 160,57 200,43 240,52 280,35 320,44 360,26 400,34 440,21",
-  "7 days": "0,76 40,68 80,72 120,51 160,57 200,45 240,53 280,30 320,39 360,25 400,32 440,18",
-  "30 days": "0,81 40,77 80,62 120,68 160,55 200,61 240,46 280,51 320,33 360,40 400,27 440,20",
-};
+const pollutantColors = ["#e8996c", "#e2b65f", "#79aaa0", "#8293c2", "#9b8cb9", "#79a677"];
+
+function TrendChart({ points }: { points: AnalyticsTrends["points"] }) {
+  const width = 440;
+  const height = 100;
+  const coordinates = points.map((point, index) => [
+    (index / Math.max(points.length - 1, 1)) * width,
+    height - (Math.min(Math.max(point.aqi, 0), 500) / 500) * height,
+  ] as const);
+  const polyline = coordinates.map(([x, y]) => `${x},${y}`).join(" ");
+
+  return (
+    <>
+      <div className="analytics-line-chart">
+        <div className="analytics-y-labels"><span>500</span><span>375</span><span>250</span><span>125</span><span>0</span></div>
+        <svg viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" role="img" aria-label="AQI trend returned by the analytics API">
+          {[0, 1, 2, 3, 4].map((row) => <line key={row} x1="0" x2={width} y1={row * (height / 4)} y2={row * (height / 4)} className="chart-gridline" />)}
+          {coordinates.length > 1 && <polyline points={polyline} className="analytics-polyline" />}
+          {coordinates.map(([x, y], index) => <circle key={points[index].timestamp} cx={x} cy={y} r="2.5" className="forecast-point" />)}
+        </svg>
+      </div>
+      {points.length > 0 && (
+        <div className="analytics-x-labels">
+          <span>{formatTimestamp(points[0].timestamp)}</span>
+          <span>{formatTimestamp(points[points.length - 1].timestamp)}</span>
+        </div>
+      )}
+    </>
+  );
+}
 
 export default function AnalyticsPage() {
-  const [period, setPeriod] = useState("7 days");
-  const [city, setCity] = useState("New Delhi");
-  const average = city === "New Delhi" ? 156 : city === "Mumbai" ? 84 : city === "Bengaluru" ? 72 : 128;
-  const cityAdjustment = city === "Mumbai" ? 0.62 : city === "Bengaluru" ? 0.53 : city === "Kolkata" ? 0.84 : 1;
+  const { cities, selectedCity, setSelectedCity } = useAirQuality();
+  const [period, setPeriod] = useState(periods[1]);
+  const [refreshVersion, setRefreshVersion] = useState(0);
+  const [analyticsResult, setAnalyticsResult] = useState<{
+    key: string;
+    overview?: AnalyticsOverview;
+    trends?: AnalyticsTrends;
+    pollutants?: AnalyticsPollutants;
+    error?: string;
+  } | null>(null);
+  const requestKey = `${selectedCity?.city ?? ""}:${period.days}:${refreshVersion}`;
+
+  useEffect(() => {
+    if (!selectedCity) return;
+    const controller = new AbortController();
+    const query = getAnalyticsQuery(selectedCity.city, period.days);
+    const key = requestKey;
+    Promise.all([
+      apiGet<AnalyticsOverview>(`/api/v1/analytics/overview?${query}`, controller.signal),
+      apiGet<AnalyticsTrends>(`/api/v1/analytics/trends?${query}`, controller.signal),
+      apiGet<AnalyticsPollutants>(`/api/v1/analytics/pollutants?${query}`, controller.signal),
+    ])
+      .then(([nextOverview, nextTrends, nextPollutants]) => {
+        setAnalyticsResult({
+          key,
+          overview: nextOverview,
+          trends: nextTrends,
+          pollutants: nextPollutants,
+        });
+      })
+      .catch((reason: unknown) => {
+        if (reason instanceof DOMException && reason.name === "AbortError") return;
+        setAnalyticsResult({
+          key,
+          error: reason instanceof Error ? reason.message : "Could not load analytics.",
+        });
+      });
+
+    return () => controller.abort();
+  }, [selectedCity, period.days, refreshVersion, requestKey]);
+
+  const activeResult = analyticsResult?.key === requestKey ? analyticsResult : null;
+  const overview = activeResult?.overview;
+  const trends = activeResult?.trends;
+  const pollutantList = activeResult?.pollutants?.pollutants ?? [];
+  const average = overview?.average_aqi;
+  const maxPollutant = Math.max(...pollutantList.map((pollutant) => pollutant.average), 1);
+  const loading = Boolean(selectedCity) && activeResult === null;
+  const error = activeResult?.error ?? null;
 
   return (
     <div className="dashboard">
@@ -30,71 +107,72 @@ export default function AnalyticsPage() {
         <div>
           <div className="eyebrow"><span className="live-dot" /> AIR QUALITY INTELLIGENCE</div>
           <h1>Air quality analytics</h1>
-          <p>Understand pollutant trends and compare readings across your city.</p>
+          <p>Explore observed air quality trends and pollutant averages from the analytics service.</p>
         </div>
-        <div className="page-actions"><span className="data-note"><span className="note-dot" /> Illustrative data</span><button className="outline-action" type="button" onClick={() => window.print()}><Download size={15} /> Export report</button></div>
+        <div className="page-actions">
+          <span className="data-note"><span className="note-dot" /> Analytics API</span>
+          <button className="outline-action" type="button" onClick={() => setRefreshVersion((version) => version + 1)} disabled={loading}><RefreshCw size={14} /> Refresh</button>
+          <button className="outline-action" type="button" onClick={() => window.print()}><Download size={15} /> Export report</button>
+        </div>
       </section>
+
+      {error && <div className="api-status api-error" role="alert">{error} Check that `AQI_ANALYTICS_URL` is configured on the API.</div>}
 
       <section className="analytics-toolbar panel">
         <label className="analytics-city">
-          <span className="control-label">CITY</span>
-          <select aria-label="Choose a city" value={city} onChange={(event) => setCity(event.target.value)}>{["New Delhi", "Mumbai", "Bengaluru", "Kolkata"].map((name) => <option key={name}>{name}</option>)}</select>
+          <span className="control-label">LOCATION</span>
+          <select aria-label="Choose a location" value={selectedCity?.city ?? ""} onChange={(event) => setSelectedCity(event.target.value)} disabled={cities.length === 0}>
+            {cities.map((city) => <option key={city.city} value={city.city}>{city.city}</option>)}
+          </select>
         </label>
         <div className="analytics-period" role="group" aria-label="Analytics time period">
-          {["24 hours", "7 days", "30 days"].map((range) => <button key={range} type="button" className={period === range ? "selected" : ""} onClick={() => setPeriod(range)} aria-pressed={period === range}>{range}</button>)}
+          {periods.map((range) => (
+            <button key={range.label} type="button" className={period.label === range.label ? "selected" : ""} onClick={() => setPeriod(range)} aria-pressed={period.label === range.label}>
+              {range.label}
+            </button>
+          ))}
         </div>
       </section>
 
       <section className="analytics-stat-grid" aria-label="Air quality summary">
-        <article className="metric-card analytics-stat"><span className="metric-name">AVERAGE AQI</span><strong>{average}</strong><span className="stat-trend good"><ArrowDownRight size={14} /> 7.2% <small>vs. previous period</small></span></article>
-        <article className="metric-card analytics-stat"><span className="metric-name">PRIMARY POLLUTANT</span><strong>PM2.5</strong><span className="stat-trend neutral">68.2 <small>µg/m³ concentration</small></span></article>
-        <article className="metric-card analytics-stat"><span className="metric-name">HEALTHY HOURS</span><strong>18 <small>/ 24</small></strong><span className="stat-trend good"><ArrowUpRight size={14} /> 2 hours <small>vs. previous period</small></span></article>
-        <article className="metric-card analytics-stat"><span className="metric-name">DATA COVERAGE</span><strong>96<span>%</span></strong><span className="stat-trend neutral">12 <small>active monitoring stations</small></span></article>
+        <article className="metric-card analytics-stat"><span className="metric-name">AVERAGE AQI</span><strong>{average == null ? "—" : average.toFixed(1)}</strong><span className="stat-trend neutral">{overview?.city ?? selectedCity?.city ?? "Selected location"}</span></article>
+        <article className="metric-card analytics-stat"><span className="metric-name">OBSERVATIONS</span><strong>{overview?.observation_count ?? "—"}</strong><span className="stat-trend neutral">In selected period</span></article>
+        <article className="metric-card analytics-stat"><span className="metric-name">MINIMUM AQI</span><strong>{overview?.minimum_aqi == null ? "—" : overview.minimum_aqi.toFixed(1)}</strong><span className="stat-trend neutral">Selected period</span></article>
+        <article className="metric-card analytics-stat"><span className="metric-name">MAXIMUM AQI</span><strong>{overview?.maximum_aqi == null ? "—" : overview.maximum_aqi.toFixed(1)}</strong><span className="stat-trend neutral">Selected period</span></article>
       </section>
 
       <section className="analytics-main-grid">
         <article className="panel analytics-trend-panel">
-          <div className="panel-heading"><div><div className="section-title">AQI over time</div><div className="section-subtitle">{city} · India AQI</div></div><span className="trend-change"><ArrowDownRight size={14} /> Improving</span></div>
-          <div className="analytics-chart-legend"><span /> Daily average AQI</div>
-          <div className="analytics-line-chart">
-            <div className="analytics-y-labels"><span>200</span><span>150</span><span>100</span><span>50</span><span>0</span></div>
-            <svg viewBox="0 0 440 100" preserveAspectRatio="none" role="img" aria-label={`AQI trend in ${city} over ${period}`}>
-              {[0, 1, 2, 3, 4].map((row) => <line key={row} x1="0" x2="440" y1={row * 25} y2={row * 25} className="chart-gridline" />)}
-              <polyline points={trendPoints[period]} className="analytics-polyline" />
-            </svg>
-          </div>
-          <div className="analytics-x-labels">{(period === "24 hours" ? ["12 AM", "6 AM", "12 PM", "6 PM"] : period === "7 days" ? ["Nov 19", "Nov 21", "Nov 23", "Nov 25"] : ["Oct 27", "Nov 3", "Nov 10", "Nov 25"]).map((label) => <span key={label}>{label}</span>)}</div>
+          <div className="panel-heading"><div><div className="section-title">AQI over time</div><div className="section-subtitle">{trends?.city ?? selectedCity?.city ?? "Selected location"} · {period.label}</div></div><span className="trend-change">{loading ? "Loading…" : `${trends?.points.length ?? 0} points`}</span></div>
+          <div className="analytics-chart-legend"><span /> Observed AQI from analytics API</div>
+          {trends && trends.points.length > 0 ? <TrendChart points={trends.points} /> : <div className="api-empty">{loading ? "Loading trend data…" : "No trend observations were returned."}</div>}
         </article>
 
         <article className="panel pollutant-breakdown">
-          <div className="panel-heading"><div><div className="section-title">Pollutant breakdown</div><div className="section-subtitle">Current concentration and daily limit</div></div><button className="info-button" type="button" aria-label="About pollutant readings"><Info size={15} /></button></div>
-          <div className="breakdown-list">
-            {pollutantData.map((pollutant) => (
-              <div className="breakdown-row" key={pollutant.name}>
-                <div className="breakdown-label"><i style={{ backgroundColor: pollutant.color }} /><span><strong>{pollutant.name}</strong><small>{pollutant.label}</small></span></div>
-                <div className="breakdown-reading"><strong>{(Number(pollutant.concentration) * cityAdjustment).toFixed(1)}</strong><small>{pollutant.unit}</small></div>
-                <div className="breakdown-track"><span style={{ width: `${pollutant.progress}%`, backgroundColor: pollutant.color }} /></div>
-                <span className={`breakdown-change ${pollutant.change < 0 ? "good" : "bad"}`}>{pollutant.change < 0 ? <ArrowDownRight size={13} /> : <ArrowUpRight size={13} />}{Math.abs(pollutant.change)}%</span>
-              </div>
-            ))}
-          </div>
+          <div className="panel-heading"><div><div className="section-title">Pollutant averages</div><div className="section-subtitle">Concentrations for {period.label}</div></div></div>
+          {pollutantList.length > 0 ? (
+            <div className="breakdown-list">
+              {pollutantList.map((pollutant, index) => (
+                <div className="breakdown-row" key={pollutant.name}>
+                  <div className="breakdown-label"><i style={{ backgroundColor: pollutantColors[index % pollutantColors.length] }} /><span><strong>{pollutant.name}</strong><small>Period average</small></span></div>
+                  <div className="breakdown-reading"><strong>{pollutant.average.toFixed(1)}</strong><small>{pollutant.unit}</small></div>
+                  <div className="breakdown-track"><span style={{ width: `${Math.min(pollutant.average / maxPollutant * 100, 100)}%`, backgroundColor: pollutantColors[index % pollutantColors.length] }} /></div>
+                </div>
+              ))}
+            </div>
+          ) : <div className="api-empty">{loading ? "Loading pollutant data…" : "No pollutant averages were returned."}</div>}
         </article>
       </section>
 
       <section className="panel analytics-table-panel">
-        <div className="panel-heading"><div><div className="section-title">City comparison</div><div className="section-subtitle">Compare today&apos;s average across monitored cities</div></div><span className="table-updated">Updated just now</span></div>
-        <div className="comparison-table-wrap">
-          <table className="comparison-table">
-            <thead><tr><th>LOCATION</th><th>AVERAGE AQI</th><th>PRIMARY POLLUTANT</th><th>24H CHANGE</th><th>STATUS</th></tr></thead>
-            <tbody>
-              {[["New Delhi", "156", "PM2.5", "−12", "Moderate"], ["Mumbai", "84", "PM2.5", "−6", "Satisfactory"], ["Bengaluru", "72", "PM2.5", "+4", "Satisfactory"], ["Kolkata", "128", "PM2.5", "−9", "Moderate"]].map(([name, aqi, pollutant, change, status]) => (
-                <tr key={name}><td><span className="city-table-pin">●</span>{name}</td><td><strong>{aqi}</strong></td><td>{pollutant}</td><td className={change.startsWith("+") ? "table-change-up" : "table-change-down"}>{change} pts</td><td><span className={`table-status ${status === "Moderate" ? "status-moderate" : "status-satisfactory"}`}>{status}</span></td></tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="panel-heading"><div><div className="section-title">Analytics coverage</div><div className="section-subtitle">Time range returned by the service</div></div><span className="table-updated">{loading ? "Loading…" : "API response"}</span></div>
+        <div className="analytics-coverage">
+          <span><strong>From</strong>{overview?.start ? formatTimestamp(overview.start) : "—"}</span>
+          <span><strong>To</strong>{overview?.end ? formatTimestamp(overview.end) : "—"}</span>
+          <span><strong>Location</strong>{overview?.city ?? selectedCity?.city ?? "—"}</span>
         </div>
       </section>
-      <footer className="dashboard-footer"><span>Airscope <span className="footer-dot">·</span> Understand your air, make healthier choices.</span><span>Demo dashboard · AQI values are illustrative and not for health decisions.</span></footer>
+      <footer className="dashboard-footer"><span>Airscope <span className="footer-dot">·</span> Understand your air, make healthier choices.</span><span>Analytics observations are provided by the configured analytics service.</span></footer>
     </div>
   );
 }
